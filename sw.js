@@ -1,5 +1,5 @@
-const CACHE_NAME = 'ifernandez-portfolio-v5';
-const CACHE_STATIC = 'ifernandez-static-v5';
+const CACHE_NAME = 'ifernandez-portfolio-v6';
+const CACHE_STATIC = 'ifernandez-static-v6';
 
 // Assets to pre-cache on install
 const PRECACHE_ASSETS = [
@@ -19,7 +19,7 @@ const PRECACHE_ASSETS = [
   '/fotos/ig.jpg',
   '/fotos/jarbees_1.jpg',
   '/fotos/archeoscope_app_mobile.png',
-  '/fotos/nightmare.jpg',
+  '/projects.json',
   '/fotos/figma1.png',
   '/fotos/figma2.png',
   '/fotos/figma3.png',
@@ -40,7 +40,7 @@ self.addEventListener('activate', (event) => {
     caches.keys().then((keys) => {
       return Promise.all(
         keys
-          .filter((key) => key !== CACHE_STATIC && key !== CACHE_NAME)
+          .filter((key) => /^ifernandez-(portfolio|static)-v\d+$/.test(key) && key !== CACHE_STATIC && key !== CACHE_NAME)
           .map((key) => caches.delete(key))
       );
     }).then(() => self.clients.claim())

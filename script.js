@@ -1,26 +1,9 @@
-// Script for side navigation
-function w3_open() {
-  var x = document.getElementById("mySidebar");
-  x.style.fontFamily="Inter, sans-serif";
-  x.style.width = "250px";
-  x.style.paddingTop = "15%";
-  x.style.display = "block";
-}
-
-// Close side navigation
-function w3_close() {
-  document.getElementById("mySidebar").style.display = "none";
-}
-
-// Used to toggle the menu on smaller screens when clicking on the menu button
 function openNav() {
-  var x = document.getElementById("navDemo");
-  if (x.className.indexOf("w3-show") == -1) {
-    x.className += " w3-show";
-  } else { 
-    x.className = x.className.replace(" w3-show", "");
-  }
+  const expanded = document.getElementById('navDemo').classList.toggle('w3-show');
+  document.querySelector('[aria-controls="navDemo"]').setAttribute('aria-expanded', String(expanded));
 }
+
+document.querySelectorAll('#navDemo a').forEach(link => link.addEventListener('click', openNav));
 
 /*-----------------------------------------------------------------------------------------*/
 /* Service Worker Registration */
@@ -60,185 +43,8 @@ window.addEventListener('appinstalled', () => {
   if (btn) btn.style.display = 'none';
 });
 
-/*-----------------------------------------------------------------------------------------*/
-/* Mobile: close nav on link click */
-document.addEventListener('DOMContentLoaded', function() {
-  var navLinks = document.querySelectorAll('#navDemo a');
-  navLinks.forEach(function(link) {
-    link.addEventListener('click', function() {
-      var x = document.getElementById("navDemo");
-      x.className = x.className.replace(" w3-show", "");
-    });
-  });
-});
-
-/*-----------------------------------------------------------------------------------------*/
-
-/*-----------------------------------------------------------------------------------------*/
-/* Experimental Systems — Particle Background */
-(function() {
-  var canvas = document.getElementById('particle-bg');
-  if (!canvas) return;
-  var ctx = canvas.getContext('2d');
-  var particles = [];
-  var mouse = { x: -9999, y: -9999 };
-  var COUNT = 60;
-
-  function resize() {
-    canvas.width = canvas.offsetWidth;
-    canvas.height = canvas.offsetHeight;
-  }
-
-  function Particle() {
-    this.reset();
-  }
-  Particle.prototype.reset = function() {
-    this.x = Math.random() * canvas.width;
-    this.y = Math.random() * canvas.height;
-    this.vx = (Math.random() - 0.5) * 0.4;
-    this.vy = (Math.random() - 0.5) * 0.4;
-    this.radius = Math.random() * 1.5 + 0.5;
-    this.alpha = Math.random() * 0.5 + 0.2;
-  };
-  Particle.prototype.update = function() {
-    // Subtle attraction toward mouse
-    var dx = mouse.x - this.x;
-    var dy = mouse.y - this.y;
-    var dist = Math.sqrt(dx * dx + dy * dy);
-    if (dist < 120) {
-      this.vx += dx * 0.00015;
-      this.vy += dy * 0.00015;
-    }
-    // Speed cap
-    var speed = Math.sqrt(this.vx * this.vx + this.vy * this.vy);
-    if (speed > 1.2) { this.vx *= 0.95; this.vy *= 0.95; }
-
-    this.x += this.vx;
-    this.y += this.vy;
-
-    if (this.x < 0 || this.x > canvas.width) this.vx *= -1;
-    if (this.y < 0 || this.y > canvas.height) this.vy *= -1;
-  };
-
-  function init() {
-    resize();
-    particles = [];
-    for (var i = 0; i < COUNT; i++) {
-      particles.push(new Particle());
-    }
-  }
-
-  function drawConnections() {
-    for (var i = 0; i < particles.length; i++) {
-      for (var j = i + 1; j < particles.length; j++) {
-        var dx = particles[i].x - particles[j].x;
-        var dy = particles[i].y - particles[j].y;
-        var dist = Math.sqrt(dx * dx + dy * dy);
-        if (dist < 90) {
-          ctx.beginPath();
-          ctx.strokeStyle = 'rgba(126,184,212,' + (0.12 * (1 - dist / 90)) + ')';
-          ctx.lineWidth = 0.5;
-          ctx.moveTo(particles[i].x, particles[i].y);
-          ctx.lineTo(particles[j].x, particles[j].y);
-          ctx.stroke();
-        }
-      }
-    }
-  }
-
-  function animate() {
-    ctx.clearRect(0, 0, canvas.width, canvas.height);
-    drawConnections();
-    for (var i = 0; i < particles.length; i++) {
-      particles[i].update();
-      ctx.beginPath();
-      ctx.arc(particles[i].x, particles[i].y, particles[i].radius, 0, Math.PI * 2);
-      ctx.fillStyle = 'rgba(126,184,212,' + particles[i].alpha + ')';
-      ctx.fill();
-    }
-    requestAnimationFrame(animate);
-  }
-
-  window.addEventListener('resize', function() {
-    resize();
-  });
-
-  var section = document.getElementById('about');
-  if (section) {
-    section.addEventListener('mousemove', function(e) {
-      var rect = canvas.getBoundingClientRect();
-      mouse.x = e.clientX - rect.left;
-      mouse.y = e.clientY - rect.top;
-    });
-    section.addEventListener('mouseleave', function() {
-      mouse.x = -9999;
-      mouse.y = -9999;
-    });
-  }
-
-  init();
-  animate();
-})();
-
-/*-----------------------------------------------------------------------------------------*/
-/* Dynamic Project Previews — loads projects.json, swaps videos with remote previews,
-   wires interactive iframe modal. Fully non-blocking: if anything fails, falls back to
-   the locally-committed video/image already in the DOM. */
 (function() {
   const CONFIG_URL = 'projects.json';
-
-  // Test if a remote resource exists (HEAD request, short timeout)
-  async function remoteExists(url) {
-    if (!url) return false;
-    try {
-      const controller = new AbortController();
-      const timeoutId = setTimeout(() => controller.abort(), 4000);
-      const res = await fetch(url, { method: 'HEAD', signal: controller.signal, mode: 'cors' });
-      clearTimeout(timeoutId);
-      return res.ok;
-    } catch (err) {
-      return false;
-    }
-  }
-
-  // Build the <source> tags and inject into an existing <video> element.
-  // If remote preview exists -> use it (webm + mp4). Else keep the existing src.
-  async function enhanceVideo(videoEl, project) {
-    if (!videoEl) return;
-
-    const hasRemoteMp4 = await remoteExists(project.previewMp4);
-    const hasRemoteWebm = await remoteExists(project.previewWebm);
-
-    if (!hasRemoteMp4 && !hasRemoteWebm) return; // keep local fallback
-
-    // Clear existing src and use <source> tags (webm first for quality)
-    const currentSrc = videoEl.getAttribute('src');
-    videoEl.removeAttribute('src');
-    videoEl.innerHTML = '';
-
-    if (hasRemoteWebm) {
-      const s = document.createElement('source');
-      s.src = project.previewWebm;
-      s.type = 'video/webm';
-      videoEl.appendChild(s);
-    }
-    if (hasRemoteMp4) {
-      const s = document.createElement('source');
-      s.src = project.previewMp4;
-      s.type = 'video/mp4';
-      videoEl.appendChild(s);
-    }
-    // Final fallback: original local source
-    if (currentSrc) {
-      const s = document.createElement('source');
-      s.src = currentSrc;
-      videoEl.appendChild(s);
-    }
-
-    videoEl.load();
-    const playPromise = videoEl.play();
-    if (playPromise && playPromise.catch) playPromise.catch(() => {});
-  }
 
   // ─── Iframe Modal ─────────────────────────────────────────────────────────
   let modalEl = null;
@@ -333,16 +139,12 @@ document.addEventListener('DOMContentLoaded', function() {
       return;
     }
 
-    // For every [data-project="key"] in the DOM, enhance its media
-    // and wire its interact button.
+    // Wire the optional project preview.
     const hosts = document.querySelectorAll('[data-project]');
     hosts.forEach((host) => {
       const key = host.getAttribute('data-project');
       const project = data.projects[key];
       if (!project) return;
-
-      const video = host.querySelector('video');
-      if (video) enhanceVideo(video, project);
 
       const interactBtn = host.querySelector('[data-interact]');
       if (interactBtn) {
@@ -373,8 +175,11 @@ function setProjectImage(projectId, imagePath, thumbElement) {
   }
   if (thumbElement && thumbElement.parentElement) {
     const thumbs = thumbElement.parentElement.querySelectorAll('.thumb-img');
-    thumbs.forEach(thumb => thumb.classList.remove('active'));
-    thumbElement.classList.add('active');
+    thumbs.forEach(thumb => {
+      thumb.classList.toggle('active', thumb === thumbElement);
+      thumb.setAttribute('aria-pressed', String(thumb === thumbElement));
+    });
+    if (mainImg) mainImg.alt = thumbElement.querySelector('img').alt;
   }
 }
 
@@ -399,9 +204,9 @@ function setPortfolioLang(lang) {
   });
 
   if (validLang === 'es') {
-    document.title = 'Ignacio Gabriel Fernández — Desarrollo de Software · Sistemas de IA · Investigación Experimental';
+    document.title = 'Ignacio Gabriel Fernández — Desarrollador de software';
   } else {
-    document.title = 'Ignacio Gabriel Fernández — Software Development · AI Systems · Experimental Research';
+    document.title = 'Ignacio Gabriel Fernández — Software Developer';
   }
 }
 
@@ -413,5 +218,4 @@ function setPortfolioLang(lang) {
   } catch (e) {}
   setPortfolioLang(saved);
 })();
-
 

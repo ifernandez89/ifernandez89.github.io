@@ -6,10 +6,10 @@
       name="viewport"
       content="width=device-width, initial-scale=1, viewport-fit=cover"
     />
-    <title>Ignacio Gabriel Fernández — Software Development · AI Systems · Experimental Research</title>
+    <title>Ignacio Gabriel Fernández — Software Developer</title>
     <meta
       name="description"
-      content="Portfolio of Ignacio Gabriel Fernández. Software Development, Local AI & Cognitive Architectures (JarBees), 3D Archaeoastronomy Simulation (ArcheoScope), WebAssembly Systems (NIGHTMARE), and Experimental Hardware-Software Research."
+      content="Software projects by Ignacio Gabriel Fernández in Paraná, Argentina. Local AI with JarBees, interactive 3D with ArcheoScope and municipal information systems."
     />
     <meta name="robots" content="index, follow" />
     <meta name="author" content="Ignacio Gabriel Fernández" />
@@ -47,13 +47,13 @@
     <!-- Open Graph -->
     <meta
       property="og:title"
-      content="Ignacio Gabriel Fernández — Software Development · AI Systems · Experimental Research"
+      content="Ignacio Gabriel Fernández — Software Developer"
     />
     <meta
       property="og:description"
-      content="Software developer focused on local AI architectures, 3D/WebGL simulation, WebAssembly systems integration, and experimental hardware-software instrumentation."
+      content="Software projects by Ignacio Gabriel Fernández in Paraná, Argentina. Local AI with JarBees, interactive 3D with ArcheoScope and municipal information systems."
     />
-    <meta property="og:image" content="https://ifernandez89.github.io/fotos/nightmare.jpg" />
+    <meta property="og:image" content="https://ifernandez89.github.io/fotos/jarbees_1.jpg" />
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://ifernandez89.github.io/" />
 
@@ -61,13 +61,13 @@
     <meta name="twitter:card" content="summary_large_image" />
     <meta
       name="twitter:title"
-      content="Ignacio Gabriel Fernández — Software Development · AI Systems · Experimental Research"
+      content="Ignacio Gabriel Fernández — Software Developer"
     />
     <meta
       name="twitter:description"
-      content="Software Development · AI Systems · 3D/WebGL · WebAssembly · Experimental Research"
+      content="Software projects by Ignacio Gabriel Fernández in Paraná, Argentina. Local AI with JarBees, interactive 3D with ArcheoScope and municipal information systems."
     />
-    <meta name="twitter:image" content="https://ifernandez89.github.io/fotos/nightmare.jpg" />
+    <meta name="twitter:image" content="https://ifernandez89.github.io/fotos/jarbees_1.jpg" />
 
     <link rel="stylesheet" href="style.css" />
     <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css" />
@@ -95,7 +95,7 @@
         "@context": "https://schema.org",
         "@type": "Person",
         "name": "Ignacio Gabriel Fernández",
-        "jobTitle": "Software Developer — AI Systems & Experimental Research",
+        "jobTitle": "Software Developer",
         "url": "https://ifernandez89.github.io/",
         "sameAs": [
           "https://www.linkedin.com/in/ignacio-fernández-b88631184",
@@ -107,7 +107,6 @@
           "RAG & Knowledge Retrieval",
           "Three.js & WebGL",
           "WebAssembly & Emscripten",
-          "C++",
           "TypeScript",
           "NestJS",
           "PostgreSQL & PostGIS",
@@ -118,17 +117,16 @@
     </script>
   </head>
   <body id="myPage">
-    <!-- Navbar -->
-    <div class="w3-top">
+    <nav class="w3-top portfolio-nav">
       <div class="w3-bar" style="z-index: 1; display: flex; align-items: center; flex-wrap: wrap;">
-        <a
+        <button
           class="w3-bar-item w3-button w3-hide-medium w3-hide-large w3-right w3-hover-white"
-          href="javascript:void(0);"
+          type="button"
           onclick="openNav()"
           aria-label="Open navigation menu"
-          style="margin-left: auto;"
+          aria-controls="navDemo" aria-expanded="false"
           ><i class="fa fa-bars" aria-hidden="true"></i
-        ></a>
+        ></button>
         <a
           href="#home"
           class="w3-bar-item w3-button w3-padding-large"
@@ -139,97 +137,26 @@
             aria-hidden="true"
           ></i
         ></a>
-
-        <!-- Core Projects Dropdown -->
-        <div class="w3-dropdown-hover w3-hide-small">
-          <a
-            href="#jarbees"
-            class="w3-bar-item w3-button w3-hide-small w3-hover-white w3-padding-large"
-            style="color: black; font-family: 'Inter', sans-serif"
-          >
-            <span data-lang="en">Core Projects</span>
-            <span data-lang="es">Proyectos Principales</span>
-            <i class="fa fa-caret-down"></i>
-          </a>
-          <br /><br />
-          <div class="w3-dropdown-content w3-card-4 w3-bar-block w3-theme-d2">
-            <a href="#jarbees" class="w3-bar-item w3-button">01 · JarBees (Local AI)</a>
-            <a href="#archeoscope" class="w3-bar-item w3-button" style="display: inline-flex; align-items: center; gap: 6px;">
-              <img src="fotos/logo-archeoscope-main.png" alt="" style="height: 14px; width: auto; object-fit: contain;" /> 02 · ArcheoScope (3D)
-            </a>
-            <a href="#wasm-runtime" class="w3-bar-item w3-button">03 · NIGHTMARE (WASM)</a>
-          </div>
-        </div>
-
-        <!-- Research & Explorations Dropdown -->
-        <div class="w3-dropdown-hover w3-hide-small">
-          <a
-            href="#research-lab"
-            class="w3-bar-item w3-button w3-hide-small w3-hover-white w3-padding-large"
-            style="color: black; font-family: 'Inter', sans-serif"
-          >
-            <span data-lang="en">Research &amp; Lab</span>
-            <span data-lang="es">Investigación y Lab</span>
-            <i class="fa fa-caret-down"></i>
-          </a>
-          <br /><br />
-          <div class="w3-dropdown-content w3-card-4 w3-bar-block w3-theme-d2">
-            <a href="#research-lab" class="w3-bar-item w3-button">
-              <span data-lang="en">🔬 Research &amp; Experiments</span>
-              <span data-lang="es">🔬 Investigación y Experimentos</span>
-            </a>
-            <a href="#explorations" class="w3-bar-item w3-button">
-              <span data-lang="en">🧩 Technical Explorations</span>
-              <span data-lang="es">🧩 Exploraciones Técnicas</span>
-            </a>
-            <a href="#about" class="w3-bar-item w3-button">
-              <span data-lang="en">⚗️ 3D Visual Lab</span>
-              <span data-lang="es">⚗️ Laboratorio Visual 3D</span>
-            </a>
-          </div>
-        </div>
-
-        <!-- Experience & Personal Work Dropdown -->
-        <div class="w3-dropdown-hover w3-hide-small">
-          <a
-            href="#experience"
-            class="w3-bar-item w3-button w3-hide-small w3-hover-white w3-padding-large"
-            style="color: black; font-family: 'Inter', sans-serif"
-          >
-            <span data-lang="en">Experience &amp; Profile</span>
-            <span data-lang="es">Experiencia y Perfil</span>
-            <i class="fa fa-caret-down"></i>
-          </a>
-          <br /><br />
-          <div class="w3-dropdown-content w3-card-4 w3-bar-block w3-theme-d2">
-            <a href="#experience" class="w3-bar-item w3-button">
-              <span data-lang="en">🏛️ Public Sector Experience</span>
-              <span data-lang="es">🏛️ Sector Público (SIGAP / TDI)</span>
-            </a>
-            <a href="#ecosystem" class="w3-bar-item w3-button">
-              <span data-lang="en">🎯 Selected Personal Work</span>
-              <span data-lang="es">🎯 Proyectos Personales</span>
-            </a>
-            <a href="#designer" class="w3-bar-item w3-button">
-              <span data-lang="en">👤 Profile &amp; Technologies</span>
-              <span data-lang="es">👤 Perfil y Tecnologías</span>
-            </a>
-            <a href="#figma" class="w3-bar-item w3-button">
-              <span data-lang="en">🎨 UI/UX Figma Prototypes</span>
-              <span data-lang="es">🎨 Prototipos UI/UX Figma</span>
-            </a>
-          </div>
-        </div>
-
-        <a
-          href="#contact"
-          class="w3-bar-item w3-button w3-hide-small w3-hover-white w3-padding-large"
-          style="color: black; font-family: 'Inter', sans-serif"
-        >
+        <a class="w3-bar-item w3-button w3-hide-small" href="#jarbees">
+          <span data-lang="en">Projects</span>
+          <span data-lang="es">Proyectos</span>
+        </a>
+        <a class="w3-bar-item w3-button w3-hide-small" href="#experience">
+          <span data-lang="en">Experience</span>
+          <span data-lang="es">Experiencia</span>
+        </a>
+        <a class="w3-bar-item w3-button w3-hide-small" href="#explorations">
+          <span data-lang="en">Other work</span>
+          <span data-lang="es">Otros trabajos</span>
+        </a>
+        <a class="w3-bar-item w3-button w3-hide-small" href="#designer">
+          <span data-lang="en">Profile</span>
+          <span data-lang="es">Perfil</span>
+        </a>
+        <a class="w3-bar-item w3-button w3-hide-small" href="#contact">
           <span data-lang="en">Contact</span>
           <span data-lang="es">Contacto</span>
         </a>
-
         <!-- Language Selector (EN / ES) -->
         <div class="lang-switch-wrap" role="group" aria-label="Language selector" style="margin-left: auto;">
           <button
@@ -258,163 +185,53 @@
         id="navDemo"
         class="w3-bar-block w3-white w3-hide w3-hide-large w3-hide-medium"
       >
-        <a href="#jarbees" class="w3-bar-item w3-button" style="color: black">
-          01 · JarBees (Local AI)
+        <a class="w3-bar-item w3-button" href="#jarbees">
+          <span data-lang="en">Projects</span>
+          <span data-lang="es">Proyectos</span>
         </a>
-        <a href="#archeoscope" class="w3-bar-item w3-button" style="color: black; display: flex; align-items: center; gap: 6px;">
-          <img src="fotos/logo-archeoscope-main.png" alt="" style="height: 14px; width: auto; object-fit: contain;" /> 02 · ArcheoScope (3D)
+        <a class="w3-bar-item w3-button" href="#experience">
+          <span data-lang="en">Experience</span>
+          <span data-lang="es">Experiencia</span>
         </a>
-        <a href="#wasm-runtime" class="w3-bar-item w3-button" style="color: black">
-          03 · NIGHTMARE (WASM)
+        <a class="w3-bar-item w3-button" href="#explorations">
+          <span data-lang="en">Other work</span>
+          <span data-lang="es">Otros trabajos</span>
         </a>
-        <a href="#research-lab" class="w3-bar-item w3-button" style="color: black">
-          <span data-lang="en">🔬 Research &amp; Experiments</span>
-          <span data-lang="es">🔬 Investigación y Experimentos</span>
+        <a class="w3-bar-item w3-button" href="#designer">
+          <span data-lang="en">Profile</span>
+          <span data-lang="es">Perfil</span>
         </a>
-        <a href="#explorations" class="w3-bar-item w3-button" style="color: black">
-          <span data-lang="en">🧩 Technical Explorations</span>
-          <span data-lang="es">🧩 Exploraciones Técnicas</span>
-        </a>
-        <a href="#experience" class="w3-bar-item w3-button" style="color: black">
-          <span data-lang="en">🏛️ Public Sector Experience</span>
-          <span data-lang="es">🏛️ Experiencia Sector Público</span>
-        </a>
-        <a href="#ecosystem" class="w3-bar-item w3-button" style="color: black">
-          <span data-lang="en">🎯 Selected Personal Work</span>
-          <span data-lang="es">🎯 Proyectos Personales</span>
-        </a>
-        <a href="#designer" class="w3-bar-item w3-button" style="color: black">
-          <span data-lang="en">👤 Profile &amp; Technologies</span>
-          <span data-lang="es">👤 Perfil y Tecnologías</span>
-        </a>
-        <a href="#contact" class="w3-bar-item w3-button" style="color: black">
-          <span data-lang="en">✉️ Contact</span>
-          <span data-lang="es">✉️ Contacto</span>
+        <a class="w3-bar-item w3-button" href="#contact">
+          <span data-lang="en">Contact</span>
+          <span data-lang="es">Contacto</span>
         </a>
       </div>
-    </div>
-
-    <!-- ============================================================================================ -->
-    <!-- LEVEL 1 — 30-SECOND OVERVIEW: HERO & CURRENT EXPLORATION -->
-    <!-- ============================================================================================ -->
+    </nav>
     <header
-      class="w3-display-container w3-content w3-wide header"
+      class="w3-display-container w3-content"
       style="max-width: 2000px"
       id="home"
     >
       <img
         class="w3-image"
         src="fotos/mmirrored1.png"
-        alt="Portfolio of Ignacio Gabriel Fernández"
+        alt=""
       />
       <div class="w3-display-middle w3-center">
         <p class="hero-kicker">
-          <span data-lang="en">PARANÁ, ARGENTINA · SOFTWARE &amp; R&amp;D PORTFOLIO</span>
-          <span data-lang="es">PARANÁ, ARGENTINA · PORTFOLIO DE SOFTWARE E I+D</span>
+          Paraná · Entre Ríos · Argentina
         </p>
         <h1 class="hero-title">Ignacio Gabriel Fernández</h1>
-        <a href="https://cafecito.app/ifernandez89" target="_blank" rel="noopener noreferrer" class="w3-button w3-round w3-small" style="color: inherit; letter-spacing: normal;"><span aria-hidden="true">&#9749;</span> Cafecito</a>
-        <p class="hero-tagline">
-          <strong data-lang="en">Software Development · AI Systems · Experimental Research</strong>
-          <strong data-lang="es">Desarrollo de Software · Sistemas de IA · Investigación Experimental</strong>
-        </p>
-        <p class="hero-sub" style="max-width: 780px; margin: 12px auto 0;">
-          <span data-lang="en">
-            Software developer focused on local AI architectures, interactive 3D/WebGL environments, WebAssembly systems integration, and experimental hardware-software instrumentation.
-          </span>
-          <span data-lang="es">
-            Desarrollador de software enfocado en arquitecturas de IA local, entornos interactivos 3D/WebGL, integración de sistemas mediante WebAssembly e instrumentación experimental entre hardware y software.
-          </span>
-        </p>
+        <p class="hero-tagline"><strong><span data-lang="en">Software developer</span>
+          <span data-lang="es">Desarrollador de software</span></strong></p>
+        <p class="hero-sub"><span data-lang="en">I build web applications and work with geographic data. My personal projects explore local AI and interactive 3D graphics.</span>
+          <span data-lang="es">Desarrollo aplicaciones web y trabajo con datos geográficos. En mis proyectos personales exploro la IA local y los gráficos 3D interactivos.</span></p>
+        <div class="hero-links"><a href="#jarbees"><span data-lang="en">Selected projects</span>
+          <span data-lang="es">Proyectos destacados</span> ↓</a><a href="#experience"><span data-lang="en">Municipal experience</span>
+          <span data-lang="es">Experiencia municipal</span> ↓</a></div>
       </div>
     </header>
-
-    <!-- Level 1: Quick Scan Strip (3 Active Lines of Exploration) -->
-    <section class="quick-overview-strip" id="quick-overview" aria-label="Current areas of work">
-      <div class="quick-overview-inner">
-        <div class="quick-overview-header">
-          <span class="quick-overview-kicker">
-            <span data-lang="en">⚡ QUICK OVERVIEW · CURRENT EXPLORATION</span>
-            <span data-lang="es">⚡ VISTA RÁPIDA · EXPLORACIÓN ACTUAL</span>
-          </span>
-          <span class="quick-overview-note">
-            <span data-lang="en">3 core projects · 4 research &amp; technical explorations · Public sector experience</span>
-            <span data-lang="es">3 proyectos principales · 4 exploraciones e investigaciones · Experiencia en sector público</span>
-          </span>
-        </div>
-
-        <div class="quick-overview-grid">
-          <!-- Pillar 1 -->
-          <div class="quick-pillar-card">
-            <h2 class="quick-pillar-title">
-              <span>🧠</span>
-              <span data-lang="en">Local AI &amp; Cognitive Architecture</span>
-              <span data-lang="es">IA Local y Arquitectura Cognitiva</span>
-            </h2>
-            <p class="quick-pillar-desc">
-              <span data-lang="en">
-                Modular backend engineering integrating local language models, hybrid RAG retrieval, persistent memory, deterministic tools, and human-supervised evaluation.
-              </span>
-              <span data-lang="es">
-                Ingeniería backend modular integrando modelos de lenguaje locales, recuperación RAG híbrida, memoria persistente, herramientas deterministas y evaluación supervisada.
-              </span>
-            </p>
-            <div class="quick-pillar-links">
-              <a href="#jarbees" class="quick-jump-chip">01 · JarBees ↓</a>
-            </div>
-          </div>
-
-          <!-- Pillar 2 -->
-          <div class="quick-pillar-card">
-            <h2 class="quick-pillar-title">
-              <span>🌌</span>
-              <span data-lang="en">3D Simulation &amp; Browser Runtimes</span>
-              <span data-lang="es">Simulación 3D y Runtimes en Navegador</span>
-            </h2>
-            <p class="quick-pillar-desc">
-              <span data-lang="en">
-                Real-time WebGL archaeoastronomy simulation, procedural audio synthesis, and native C++/SDL2 engines compiled to WebAssembly with persistent browser storage.
-              </span>
-              <span data-lang="es">
-                Simulación arqueoastronómica en tiempo real con WebGL, síntesis de audio procedural y motores nativos C++/SDL2 compilados a WebAssembly con persistencia en navegador.
-              </span>
-            </p>
-            <div class="quick-pillar-links">
-              <a href="#archeoscope" class="quick-jump-chip">02 · ArcheoScope ↓</a>
-              <a href="#wasm-runtime" class="quick-jump-chip">03 · NIGHTMARE WASM ↓</a>
-              <a href="#research-lab" class="quick-jump-chip">05 · Retro Hub ↓</a>
-            </div>
-          </div>
-
-          <!-- Pillar 3 -->
-          <div class="quick-pillar-card">
-            <h2 class="quick-pillar-title">
-              <span>📡</span>
-              <span data-lang="en">Physical Computing &amp; System Bridges</span>
-              <span data-lang="es">Physical Computing y Puentes de Sistema</span>
-            </h2>
-            <p class="quick-pillar-desc">
-              <span data-lang="en">
-                Real-time geomagnetic sensor telemetry, parametric 3D geometry validation, Web-to-Windows desktop input control, and applied public-sector systems.
-              </span>
-              <span data-lang="es">
-                Telemetría geomagnética de sensores en tiempo real, validación de geometría paramétrica 3D, control entre interfaces web y escritorio Windows, y sistemas en el sector público.
-              </span>
-            </p>
-            <div class="quick-pillar-links">
-              <a href="#research-lab" class="quick-jump-chip">04 · Scientific Lab ↓</a>
-              <a href="#explorations" class="quick-jump-chip">06 · Object Lab ↓</a>
-              <a href="#explorations" class="quick-jump-chip">07 · JarBeesMotion ↓</a>
-              <a href="#experience" class="quick-jump-chip">08 · SIGAP / TDI ↓</a>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ============================================================================================ -->
-    <!-- LEVEL 2 — CORE PROJECTS (01. JARBEES · 02. ARCHEOSCOPE · 03. NIGHTMARE) -->
-    <!-- ============================================================================================ -->
+    <main>
 
     <!-- 01. JarBees — Core Project -->
     <div
@@ -449,8 +266,8 @@
                 width: fit-content;
               "
             >
-              <span data-lang="en">01 · CORE PROJECT · ACTIVE DEVELOPMENT</span>
-              <span data-lang="es">01 · PROYECTO PRINCIPAL · EN DESARROLLO ACTIVO</span>
+              <span data-lang="en">01 · Local AI</span>
+          <span data-lang="es">01 · IA local</span>
             </span>
 
             <h2
@@ -467,96 +284,29 @@
               JarBees
             </h2>
 
-            <p
-              class="body-text"
-              style="color: #7eb8d4; font-size: 1.05rem; margin-bottom: 16px; font-weight: 500;"
-            >
-              <span data-lang="en">Local AI · Cognitive Architecture · Full-Stack Engineering</span>
-              <span data-lang="es">IA Local · Arquitectura Cognitiva · Ingeniería Full-Stack</span>
-            </p>
-
-            <p
-              class="body-text w3-text-light-grey"
-              style="margin-bottom: 14px; line-height: 1.75; font-size: 1rem"
-            >
-              <span data-lang="en">
-                Development of a local-first AI architecture that integrates local language models, hybrid knowledge retrieval (RAG), persistent episodic memory, deterministic tools, and human-in-the-loop supervision mechanisms.
-              </span>
-              <span data-lang="es">
-                Desarrollo de una arquitectura de IA local que integra modelos de lenguaje locales, recuperación híbrida de conocimiento (RAG), memoria episódica persistente, herramientas deterministas y mecanismos de supervisión humana.
-              </span>
-            </p>
-
-            <!-- Evolution Track (from full-stack origin to cognitive architecture) -->
-            <div class="evolution-track" aria-label="Project evolution">
-              <span class="evolution-label">
-                <span data-lang="en">Evolution:</span>
-                <span data-lang="es">Evolución:</span>
-              </span>
-              <span class="evolution-step">
-                <span data-lang="en">1. Full-Stack Origin</span>
-                <span data-lang="es">1. Origen Full-Stack</span>
-              </span>
-              <span class="evolution-arrow">→</span>
-              <span class="evolution-step">
-                <span data-lang="en">2. Local LLM &amp; RAG</span>
-                <span data-lang="es">2. IA Local y RAG</span>
-              </span>
-              <span class="evolution-arrow">→</span>
-              <span class="evolution-step">
-                <span data-lang="en">3. Memory &amp; Orchestration</span>
-                <span data-lang="es">3. Memoria y Orquestación</span>
-              </span>
-              <span class="evolution-arrow">→</span>
-              <span class="evolution-step">
-                <span data-lang="en">4. Supervised Evaluation</span>
-                <span data-lang="es">4. Evaluación Supervisada</span>
-              </span>
-              <span class="evolution-arrow">→</span>
-              <span class="evolution-step">
-                <span data-lang="en">5. Lab Integration</span>
-                <span data-lang="es">5. Integración con Lab</span>
-              </span>
-            </div>
-
-            <!-- Recruiter Summary Box -->
-            <div class="core-meta-list">
-              <div class="core-meta-item">
-                <span data-lang="en"><strong>Contributions:</strong> Modular backend architecture, vector &amp; relational RAG pipeline, persistent memory verification, context orchestration, evaluation workflows, voice pipeline, and interactive 3D web interface.</span>
-                <span data-lang="es"><strong>Contribuciones:</strong> Arquitectura backend modular, sistema RAG vectorial y relacional, verificación de memoria persistente, orquestación de contexto, evaluación comparativa, pipeline de voz e interfaz web 3D.</span>
-              </div>
-              <div class="core-meta-item">
-                <span data-lang="en"><strong>Technologies:</strong> TypeScript, NestJS, PostgreSQL, pgvector, Prisma, Python, Local LLMs (Ollama / llama.cpp), Next.js, and Three.js.</span>
-                <span data-lang="es"><strong>Tecnologías:</strong> TypeScript, NestJS, PostgreSQL, pgvector, Prisma, Python, LLMs locales (Ollama / llama.cpp), Next.js y Three.js.</span>
-              </div>
-              <div class="core-meta-item">
-                <span data-lang="en"><strong>Status:</strong> Active development. Core retrieval, memory, voice, and UI layers are functional; advanced execution remains human-supervised and depends on local GPU infrastructure.</span>
-                <span data-lang="es"><strong>Estado:</strong> En evolución activa. Las capas de recuperación, memoria, voz e interfaz son funcionales; la ejecución avanzada permanece bajo supervisión humana y depende de infraestructura GPU local.</span>
-              </div>
-            </div>
-
-            <!-- Expandable 3-Level Verification Accordion -->
-            <details class="tech-accordion">
-              <summary>
-                <span data-lang="en">Technical Summary — Working · Built · Exploratory Scope</span>
-                <span data-lang="es">Resumen Técnico — Qué funciona · Qué desarrollé · En exploración</span>
-              </summary>
-              <div class="tech-accordion-body">
-                <div>
-                  <span data-lang="en"><strong>1. What is working:</strong> Semantic and relational knowledge retrieval (`pgvector` + entity graph), episodic memory classification with database provenance checks, local GPU inference with speech-to-text/text-to-speech, and a Next.js web interface with a rigged 3D avatar.</span>
-                  <span data-lang="es"><strong>1. Qué está funcionando:</strong> Recuperación semántica y relacional de conocimiento (`pgvector` + grafo de entidades), memoria episódica con verificación de procedencia en base de datos, inferencia en GPU local con voz bidireccional e interfaz web en Next.js con avatar 3D interactivo.</span>
-                </div>
-                <div>
-                  <span data-lang="en"><strong>2. What I built:</strong> Evolved the project from an initial full-stack CRUD application (`productos_crud_bkd` / `productos_crud_frd`) into a multi-module cognitive backend with controlled evaluation states, transactional rollback, and human authorization gates.</span>
-                  <span data-lang="es"><strong>2. Qué desarrollé concretamente:</strong> Evolucioné el sistema desde una aplicación full-stack inicial (`productos_crud_bkd` / `productos_crud_frd`) hacia un backend cognitivo modular con estados de evaluación controlada, reversión transaccional y compuertas de autorización humana.</span>
-                </div>
-                <div>
-                  <span data-lang="en"><strong>3. Exploratory / Limitations:</strong> Full model inference and database retrieval run on local workstation hardware; the public GitHub Pages demo showcases the web interface and 3D avatar. Multi-step execution is intentionally gated by human approval rather than operating as an unconstrained autonomous agent.</span>
-                  <span data-lang="es"><strong>3. En exploración / Limitaciones:</strong> La inferencia completa y la base de datos operan sobre hardware local; la demo pública en GitHub Pages muestra la interfaz web y el avatar 3D. La ejecución multi-paso está deliberadamente sujeta a supervisión humana en lugar de operar con autonomía irrestricta.</span>
-                </div>
-              </div>
-            </details>
-
+            <p class="stack">TypeScript · NestJS · PostgreSQL / pgvector · Next.js</p>
+        <p class="project-copy">
+          <span data-lang="en">JarBees began as a product catalog. With AI assistance, I turned it into a personal assistant that runs language models locally, searches documents and keeps context between conversations.</span>
+          <span data-lang="es">JarBees empezó como un catálogo de productos. Con ayuda de IA, lo convertí en un asistente personal que ejecuta modelos de lenguaje en mi equipo, consulta documentos y conserva el contexto entre conversaciones.</span>
+        </p>
+        <p class="project-copy">
+          <span data-lang="en">In 2026 I focused on how the assistant chooses its sources. I tested cases where it retrieved irrelevant documents or reused references from a previous question.</span>
+          <span data-lang="es">En 2026 me concentré en cómo el asistente elige sus fuentes. Probé casos en los que recuperaba documentos irrelevantes o reutilizaba referencias de una pregunta anterior.</span>
+        </p>
+      <details class="tech-accordion">
+        <summary><span data-lang="en">Testing and human review</span>
+          <span data-lang="es">Pruebas y revisión humana</span></summary>
+        <div class="tech-accordion-body">
+        <p class="project-copy">
+          <span data-lang="en">For coding tasks, a prototype prepares changes in a separate Git working tree. The interface shows the diff, an HTML preview and Playwright checks so I can accept or discard the proposal.</span>
+          <span data-lang="es">Para tareas de programación, un prototipo prepara cambios en una copia de trabajo aislada con Git. La interfaz muestra las diferencias, una vista previa del HTML y las pruebas de Playwright para que pueda aceptar o descartar la propuesta.</span>
+        </p>
+        <p class="project-copy">
+          <span data-lang="en">The public interface requires a local backend to run the assistant.</span>
+          <span data-lang="es">La interfaz pública requiere un servidor local para ejecutar el asistente.</span>
+        </p>
+        </div>
+      </details>
             <!-- Action Links -->
             <div style="display: flex; gap: 10px; align-items: center; flex-wrap: wrap;">
               <a
@@ -567,10 +317,9 @@
                 style="margin-top: 0; text-decoration: none;"
               >
                 <i class="fa fa-github" aria-hidden="true"></i>
-                <span data-lang="en">Backend Repo ↗</span>
-                <span data-lang="es">Repositorio Backend ↗</span>
+                <span data-lang="en">Backend ↗</span>
+                <span data-lang="es">Backend ↗</span>
               </a>
-              <a href="https://cafecito.app/ifernandez89" target="_blank" rel="noopener noreferrer" class="btn-interact btn-interact-dark" style="margin-top: 0;"><span aria-hidden="true">&#9749;</span> Cafecito</a>
               <a
                 href="https://github.com/ifernandez89/productos_crud_frd"
                 target="_blank"
@@ -579,8 +328,8 @@
                 style="margin-top: 0; text-decoration: none;"
               >
                 <i class="fa fa-github" aria-hidden="true"></i>
-                <span data-lang="en">Frontend Repo ↗</span>
-                <span data-lang="es">Repositorio Frontend ↗</span>
+                <span data-lang="en">Frontend ↗</span>
+                <span data-lang="es">Frontend ↗</span>
               </a>
               <a
                 href="https://ifernandez89.github.io/productos_crud_frd/"
@@ -589,8 +338,8 @@
                 class="btn-interact"
                 style="margin-top: 0; text-decoration: none;"
               >
-                <span data-lang="en">🌐 Web Interface Demo ↗</span>
-                <span data-lang="es">🌐 Demo Interfaz Web ↗</span>
+                <span data-lang="en">Web interface ↗</span>
+                <span data-lang="es">Interfaz web ↗</span>
               </a>
             </div>
           </div>
@@ -611,25 +360,14 @@
                 />
               </div>
               <div class="gallery-thumbs">
-                <img
-                  src="fotos/jarbees_1.jpg"
-                  class="thumb-img active"
-                  onclick="setProjectImage('jarbees', 'fotos/jarbees_1.jpg', this)"
-                  alt="JarBees Interface View 1"
-                />
-                <img
-                  src="fotos/jarbees_2.jpg"
-                  class="thumb-img"
-                  onclick="setProjectImage('jarbees', 'fotos/jarbees_2.jpg', this)"
-                  alt="JarBees Interface View 2"
-                />
+                <button type="button" class="thumb-img active" aria-pressed="true" onclick="setProjectImage('jarbees', 'fotos/jarbees_1.jpg', this)" ><img src="fotos/jarbees_1.jpg" alt="JarBees Interface View 1" /></button>
+                <button type="button" class="thumb-img" aria-pressed="false" onclick="setProjectImage('jarbees', 'fotos/jarbees_2.jpg', this)" ><img src="fotos/jarbees_2.jpg" alt="JarBees Interface View 2" /></button>
               </div>
             </div>
           </div>
         </div>
       </div>
     </div>
-
     <!-- 02. ArcheoScope — Core Project -->
     <div
       class="w3-row w3-padding-64 w3-card-2"
@@ -645,7 +383,8 @@
         border-top: 2px solid #1a3a5c;
       "
     >
-      <div class="w3-col m5 w3-center" style="padding: 20px 16px">
+      <div class="jarbees-container feature-grid">
+      <div class="w3-center" style="padding: 20px 16px">
         <div class="archeoscope-gallery" style="max-width: 340px; width: 100%; margin: 0 auto;">
           <div class="gallery-main-img item" style="border-radius: 24px; overflow: hidden; box-shadow: 0 12px 48px rgba(0, 100, 180, 0.35), 0 0 80px rgba(0, 60, 120, 0.2);">
             <img
@@ -656,32 +395,13 @@
             />
           </div>
           <div class="gallery-thumbs" style="justify-content: center; margin-top: 12px;">
-            <img
-              src="fotos/archeoscope_app_mobile.png"
-              class="thumb-img active"
-              onclick="setProjectImage('archeoscope', 'fotos/archeoscope_app_mobile.png', this)"
-              alt="ArcheoScope Mobile Observatory"
-              style="width: 60px; height: 45px;"
-            />
-            <img
-              src="fotos/archeoscope_1.jpg"
-              class="thumb-img"
-              onclick="setProjectImage('archeoscope', 'fotos/archeoscope_1.jpg', this)"
-              alt="ArcheoScope Sky View"
-              style="width: 60px; height: 45px;"
-            />
-            <img
-              src="fotos/archeoscope_2.jpg"
-              class="thumb-img"
-              onclick="setProjectImage('archeoscope', 'fotos/archeoscope_2.jpg', this)"
-              alt="ArcheoScope Solar System Simulation"
-              style="width: 60px; height: 45px;"
-            />
+            <button type="button" class="thumb-img active" aria-pressed="true" onclick="setProjectImage('archeoscope', 'fotos/archeoscope_app_mobile.png', this)" style="width: 60px; height: 45px;"><img src="fotos/archeoscope_app_mobile.png" alt="ArcheoScope Mobile Observatory" /></button>
+            <button type="button" class="thumb-img" aria-pressed="false" onclick="setProjectImage('archeoscope', 'fotos/archeoscope_1.jpg', this)" style="width: 60px; height: 45px;"><img src="fotos/archeoscope_1.jpg" alt="ArcheoScope Sky View" /></button>
+            <button type="button" class="thumb-img" aria-pressed="false" onclick="setProjectImage('archeoscope', 'fotos/archeoscope_2.jpg', this)" style="width: 60px; height: 45px;"><img src="fotos/archeoscope_2.jpg" alt="ArcheoScope Solar System Simulation" /></button>
           </div>
         </div>
       </div>
-
-      <div class="w3-col m7" style="padding: 12px 24px;">
+      <div class="feature-text">
         <span
           class="w3-tag tag-text"
           style="
@@ -694,8 +414,8 @@
             display: inline-block;
           "
         >
-          <span data-lang="en">02 · CORE PROJECT · INTERACTIVE 3D &amp; ASTRONOMY</span>
-          <span data-lang="es">02 · PROYECTO PRINCIPAL · 3D INTERACTIVO Y ASTRONOMÍA</span>
+          <span data-lang="en">02 · Interactive astronomy</span>
+          <span data-lang="es">02 · Astronomía interactiva</span>
         </span>
 
         <div style="display: flex; align-items: center; gap: 14px; margin-bottom: 8px; flex-wrap: wrap;">
@@ -718,64 +438,25 @@
           </h2>
         </div>
 
-        <p
-          class="body-text"
-          style="color: #7eb8d4; font-size: 1.02rem; margin-bottom: 14px; font-weight: 500;"
-        >
-          <span data-lang="en">Three.js · WebGL · 3D Simulation · Astronomy · Interactive Experiences</span>
-          <span data-lang="es">Three.js · WebGL · Simulación 3D · Astronomía · Experiencias Interactivas</span>
+        <p class="stack">Three.js · React Three Fiber · WebGL · Web Audio</p>
+        <p class="project-copy">
+          <span data-lang="en">ArcheoScope brings together two ways to explore the sky. On desktop, you can visit 3D recreations of archaeological sites. On mobile, you can use the sky viewer to identify stars and planets.</span>
+          <span data-lang="es">ArcheoScope reúne dos formas de explorar el cielo. En computadora se pueden recorrer recreaciones 3D de sitios arqueológicos. En el celular, el observatorio permite identificar estrellas y planetas.</span>
         </p>
-
-        <p
-          class="body-text w3-text-light-grey"
-          style="margin-bottom: 16px; line-height: 1.75; font-size: 0.98rem"
-        >
-          <span data-lang="en">
-            Interactive 3D archaeoastronomy platform and real-time sky observatory running in the browser. Combines a <strong>PC 3D exploration experience</strong> across ancient ceremonial sites with a <strong>mobile astronomical observatory</strong> for real-time sky tracking, constellations, and historical calendars.
-          </span>
-          <span data-lang="es">
-            Plataforma interactiva de arqueoastronomía 3D y observatorio celeste en tiempo real en el navegador. Combina un <strong>entorno de exploración 3D para PC</strong> sobre sitios ceremoniales antiguos con un <strong>observatorio astronómico móvil</strong> de posiciones celestes, constelaciones y calendarios históricos.
-          </span>
+        <p class="project-copy">
+          <span data-lang="en">I worked on scene navigation, integrating astronomical calculations and procedural sound. In 2026 I also prepared a browser build for itch.io.</span>
+          <span data-lang="es">Trabajé en la navegación de las escenas, la integración de cálculos astronómicos y la generación de sonido. En 2026 preparé una versión web para itch.io.</span>
         </p>
-
-        <!-- Recruiter Summary Box -->
-        <div class="core-meta-list">
-          <div class="core-meta-item">
-            <span data-lang="en"><strong>Contributions:</strong> 3D scene architecture, astronomical ephemeris integration, custom GLSL atmospheric/terrain shaders, procedural Web Audio synthesis, responsive mobile observatory, and static web packaging.</span>
-            <span data-lang="es"><strong>Contribuciones:</strong> Arquitectura de escena 3D, integración de cálculo de efemérides, shaders GLSL de atmósfera y terreno, síntesis de audio procedural en Web Audio, observatorio móvil adaptable y empaquetado web.</span>
-          </div>
-          <div class="core-meta-item">
-            <span data-lang="en"><strong>Technologies:</strong> Next.js, React, TypeScript, Three.js, React Three Fiber, astronomy-engine (VSOP87), GLSL Shaders, and Web Audio API.</span>
-            <span data-lang="es"><strong>Tecnologías:</strong> Next.js, React, TypeScript, Three.js, React Three Fiber, astronomy-engine (VSOP87), GLSL Shaders y Web Audio API.</span>
-          </div>
-          <div class="core-meta-item">
-            <span data-lang="en"><strong>Status:</strong> Functional public release (`v1.3.0`) with PC 3D exploration and mobile observatory live on GitHub Pages. Cooperative multiplayer and additional archaeological sites remain on the development roadmap.</span>
-            <span data-lang="es"><strong>Estado:</strong> Versión pública funcional (`v1.3.0`) con exploración 3D en PC y observatorio móvil activos en GitHub Pages. El modo multijugador cooperativo y nuevos sitios arqueológicos continúan en la hoja de ruta.</span>
-          </div>
+      <details class="tech-accordion">
+        <summary><span data-lang="en">Trailer and visual credits</span>
+          <span data-lang="es">Tráiler y créditos visuales</span></summary>
+        <div class="tech-accordion-body">
+          <p id="archeoscope-pc"><a href="https://www.youtube.com/watch?v=t3qUjLpuhYc"><span data-lang="en">Watch trailer</span>
+          <span data-lang="es">Ver tráiler</span> ↗</a></p>
+          <p><span data-lang="en">Video and game art by</span>
+          <span data-lang="es">Arte del video y del juego de</span> <a href="https://www.behance.net/gallery/191229561/Portfolio-artistico">Paola Quagliano ↗</a></p>
         </div>
-
-        <!-- Expandable 3-Level Verification Accordion -->
-        <details class="tech-accordion">
-          <summary>
-            <span data-lang="en">Technical Summary — Working · Built · Exploratory Scope</span>
-            <span data-lang="es">Resumen Técnico — Qué funciona · Qué desarrollé · En exploración</span>
-          </summary>
-          <div class="tech-accordion-body">
-            <div>
-              <span data-lang="en"><strong>1. What is working:</strong> 3D exploration across 6 archaeological sites (*Giza, Puma Punku, Teotihuacán, Easter Island, Tres Zapotes, Göbekli Tepe*), star catalog and 3D Solar System simulation on PC; real-time lunar/planetary tracking, 27 constellations, Maya &amp; Babylonian calendars, and weather telemetry on mobile.</span>
-              <span data-lang="es"><strong>1. Qué está funcionando:</strong> Exploración 3D en 6 sitios arqueológicos (*Giza, Puma Punku, Teotihuacán, Isla de Pascua, Tres Zapotes, Göbekli Tepe*), catálogo estelar y Sistema Solar 3D en PC; seguimiento lunar/planetario en tiempo real, 27 constelaciones, calendarios Maya y Babilónico, y clima en móvil.</span>
-            </div>
-            <div>
-              <span data-lang="en"><strong>2. What I built:</strong> End-to-end 3D rendering pipeline, spatial alignment between VSOP87 astronomical coordinates and local horizon geometry, GPU instancing/culling optimizations, and harmonic orbital audio synthesis.</span>
-              <span data-lang="es"><strong>2. Qué desarrollé concretamente:</strong> Pipeline completo de renderizado 3D, alineación espacial entre coordenadas astronómicas VSOP87 y geometría del horizonte local, optimización en GPU y síntesis sonora armónica basada en órbitas planetarias.</span>
-            </div>
-            <div>
-              <span data-lang="en"><strong>3. Exploratory / Roadmap:</strong> Multi-user synchronization, native mobile store packaging, and community mission editing tools are planned for future iterations.</span>
-              <span data-lang="es"><strong>3. En exploración / Hoja de ruta:</strong> La sincronización multijugador, el empaquetado nativo para tiendas móviles y el editor comunitario de misiones están proyectados para futuras etapas.</span>
-            </div>
-          </div>
-        </details>
-
+      </details>
         <div style="display: flex; gap: 12px; flex-wrap: wrap; align-items: center;">
           <a
             href="https://ifernandez89.github.io/ArcheoScope/"
@@ -791,8 +472,8 @@
               border: 1px solid #2a5a8c;
             "
           >
-            <span data-lang="en">🚀 Launch Application ↗</span>
-            <span data-lang="es">🚀 Abrir Aplicación ↗</span>
+            <span data-lang="en">Launch Application ↗</span>
+            <span data-lang="es">Abrir aplicación ↗</span>
           </a>
           <a
             href="https://github.com/ifernandez89/ArcheoScope"
@@ -825,1199 +506,83 @@
         </div>
       </div>
     </div>
-
-    <!-- ArcheoScope Official Teaser Video Row -->
-    <div
-      class="w3-row w3-padding-32 w3-card-2"
-      id="archeoscope-pc"
-      style="
-        background: linear-gradient(135deg, #080810 0%, #0a0f1a 100%);
-        border-top: 1px solid #1a3a5c;
-      "
-    >
-      <div class="w3-container w3-center" style="padding: 24px 20px">
-        <p
-          class="tag-text"
-          style="
-            color: #7eb8d4;
-            letter-spacing: 2px;
-            margin-bottom: 16px;
-            font-size: 0.8rem;
-          "
-        >
-          <span data-lang="en">🎬 ARCHEOSCOPE — OFFICIAL VIDEO DEMONSTRATION</span>
-          <span data-lang="es">🎬 ARCHEOSCOPE — DEMOSTRACIÓN EN VIDEO OFICIAL</span>
+    </div>
+    <div class="folio-band" id="experience">
+      <div class="folio-inner">
+        <p class="eyebrow"><span data-lang="en">Public sector experience</span>
+          <span data-lang="es">Experiencia en el sector público</span></p>
+        <h2>Municipalidad de Paraná</h2>
+        <div class="municipal">
+          <article>
+            <h3>SIGAP · <span data-lang="en">Public lighting</span>
+          <span data-lang="es">Alumbrado público</span></h3>
+                    <p class="project-copy">
+          <span data-lang="en">I developed a system to manage technical records for public lighting. I used Java, PostgreSQL with PostGIS and QGIS to connect each record to its location on a map.</span>
+          <span data-lang="es">Desarrollé un sistema para gestionar los registros técnicos del alumbrado público. Usé Java, PostgreSQL con PostGIS y QGIS para vincular cada registro con su ubicación en el mapa.</span>
         </p>
-
-        <div
-          id="archeoscope-teaser-wrap"
-          style="max-width: 720px; margin: 0 auto 20px; position: relative; border-radius: 16px; overflow: hidden; box-shadow: 0 8px 48px rgba(0,100,200,0.35);"
-        >
-          <div
-            id="archeoscope-teaser-thumb"
-            role="button"
-            tabindex="0"
-            aria-label="Play ArcheoScope official teaser trailer"
-            onclick="(function(){
-              var wrap = document.getElementById('archeoscope-teaser-wrap');
-              var thumb = document.getElementById('archeoscope-teaser-thumb');
-              var iframe = document.createElement('iframe');
-              iframe.src = 'https://www.youtube.com/embed/t3qUjLpuhYc?autoplay=1&rel=0&modestbranding=1';
-              iframe.title = 'ArcheoScope — Official Teaser Trailer';
-              iframe.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture';
-              iframe.allowFullscreen = true;
-              iframe.style.cssText = 'width:100%;aspect-ratio:16/9;border:none;display:block;';
-              thumb.style.display = 'none';
-              wrap.appendChild(iframe);
-            })()"
-            onkeydown="if(event.key==='Enter'||event.key===' ')this.click()"
-            style="cursor: pointer; position: relative; display: block; line-height: 0;"
-          >
-            <img
-              src="https://img.youtube.com/vi/t3qUjLpuhYc/maxresdefault.jpg"
-              alt="ArcheoScope — Official Teaser Trailer"
-              style="width: 100%; display: block;"
-              onerror="this.src='https://img.youtube.com/vi/t3qUjLpuhYc/hqdefault.jpg'"
-            />
-            <div style="
-              position: absolute; inset: 0;
-              display: flex; flex-direction: column;
-              align-items: center; justify-content: center;
-              background: rgba(5, 10, 25, 0.4);
-            ">
-              <div style="
-                width: 72px; height: 72px;
-                background: rgba(255,255,255,0.15);
-                backdrop-filter: blur(6px);
-                -webkit-backdrop-filter: blur(6px);
-                border: 2px solid rgba(126,184,212,0.65);
-                border-radius: 50%;
-                display: flex; align-items: center; justify-content: center;
-                box-shadow: 0 0 36px rgba(126,184,212,0.45);
-              ">
-                <svg width="28" height="28" viewBox="0 0 24 24" fill="#7eb8d4" xmlns="http://www.w3.org/2000/svg" style="margin-left:4px">
-                  <path d="M8 5v14l11-7z"/>
-                </svg>
-              </div>
-              <span style="
-                color: #7eb8d4;
-                font-family: 'Inter', sans-serif;
-                font-size: 0.82rem;
-                letter-spacing: 2px;
-                margin-top: 12px;
-                text-shadow: 0 2px 8px rgba(0,0,0,0.85);
-                font-weight: 600;
-              ">
-                <span data-lang="en">▶ WATCH OFFICIAL TEASER</span>
-                <span data-lang="es">▶ VER TEASER OFICIAL</span>
-              </span>
-            </div>
-          </div>
-        </div>
-
-        <!-- Graphic Art Credit -->
-        <div style="
-          display: inline-flex;
-          align-items: center;
-          gap: 10px;
-          background: rgba(26,58,92,0.35);
-          border: 1px solid rgba(126,184,212,0.2);
-          border-radius: 12px;
-          padding: 8px 18px;
-          flex-wrap: wrap;
-          justify-content: center;
-        ">
-          <span style="font-size: 1rem;">🎨</span>
-          <span class="body-text" style="color: #b0cfe0; font-size: 86%; letter-spacing: 0.4px;">
-            <span data-lang="en">Video &amp; game visual art collaboration:</span>
-            <span data-lang="es">Arte visual del video y del juego:</span>
-            <a
-              href="https://www.behance.net/gallery/191229561/Portfolio-artistico"
-              target="_blank"
-              rel="noopener noreferrer"
-              style="
-                color: #7eb8d4;
-                font-weight: 600;
-                text-decoration: none;
-                border-bottom: 1px solid rgba(126,184,212,0.45);
-              "
-            >Paola Quagliano ↗</a>
-          </span>
+          </article>
+          <article>
+            <h3>TDI · GEDO</h3>
+                    <p class="project-copy">
+          <span data-lang="en">I contributed to municipal digital transformation initiatives, supporting administrative workflows and the use of electronic official documents.</span>
+          <span data-lang="es">Colaboré con el área de Innovación Pública y Transformación Digital en la digitalización de trámites y el uso de herramientas de generación de documentos electrónicos oficiales.</span>
+        </p>
+          </article>
         </div>
       </div>
     </div>
-
-    <!-- 03. NIGHTMARE / DevilutionX WASM — Core Project -->
-    <div
-      class="w3-row w3-padding-64 w3-card-2"
-      id="wasm-runtime"
-      data-project="nightmare"
-      style="
-        background: linear-gradient(
-          135deg,
-          #060810 0%,
-          #0e111d 45%,
-          #080a14 100%
-        );
-        border-top: 2px solid #2a1b38;
-        color: #fff;
-      "
-    >
-      <div class="wasm-container">
-        <div class="wasm-row">
-          <div class="wasm-col-text">
-            <span
-              class="w3-tag tag-text wasm-badge"
-              style="
-                background: rgba(186, 85, 211, 0.12);
-                color: #c988f7;
-                border: 1px solid rgba(186, 85, 211, 0.35);
-                border-radius: 20px;
-                letter-spacing: 2px;
-                padding: 5px 16px;
-                margin-bottom: 14px;
-                display: inline-block;
-                width: fit-content;
-              "
-            >
-              <span data-lang="en">03 · CORE PROJECT · WEBASSEMBLY &amp; SYSTEMS PORT</span>
-              <span data-lang="es">03 · PROYECTO PRINCIPAL · PORT WEBASSEMBLY Y SISTEMAS</span>
-            </span>
-
-            <h2
-              class="w3-text-white"
-              style="
-                font-family: 'Inter', sans-serif;
-                font-weight: 700;
-                letter-spacing: 2px;
-                font-size: 2rem;
-                margin-top: 0;
-                margin-bottom: 6px;
-              "
-            >
-              NIGHTMARE — DevilutionX WASM
-            </h2>
-
-            <p
-              class="body-text"
-              style="color: #c988f7; font-size: 1.02rem; margin-bottom: 14px; font-weight: 500;"
-            >
-              <span data-lang="en">C++ · Emscripten · WebAssembly · SDL2 · Browser Persistence</span>
-              <span data-lang="es">C++ · Emscripten · WebAssembly · SDL2 · Persistencia en Navegador</span>
-            </p>
-
-            <p
-              class="body-text w3-text-light-grey"
-              style="margin-bottom: 16px; line-height: 1.75; font-size: 0.98rem"
-            >
-              <span data-lang="en">
-                Technical adaptation and WebAssembly compilation of the open-source <code>DevilutionX</code> engine (C++/SDL2 reconstruction of <em>Diablo I</em>) to execute natively inside modern web browsers with hardware-accelerated WebGL rendering, local asset management, and persistent savegame storage.
-              </span>
-              <span data-lang="es">
-                Adaptación técnica y compilación a WebAssembly del motor open-source <code>DevilutionX</code> (reconstrucción en C++/SDL2 de <em>Diablo I</em>) para ejecutarse directamente en navegadores modernos con aceleración WebGL, gestión de archivos en cliente y persistencia local de partidas.
-              </span>
-            </p>
-
-            <!-- Recruiter Summary Box -->
-            <div class="core-meta-list purple-accent">
-              <div class="core-meta-item">
-                <span data-lang="en"><strong>Contributions (vs. inherited engine):</strong> While the core C++/SDL2 game engine comes from the upstream <em>DevilutionX</em> project, I built the Emscripten/WASM web compilation pipeline, asynchronous virtual filesystem synchronization (<code>IndexedDB</code>), browser asset manager, and custom expansion/restoration design specifications.</span>
-                <span data-lang="es"><strong>Contribuciones (frente al motor heredado):</strong> Mientras el motor C++/SDL2 base proviene del proyecto <em>DevilutionX</em>, desarrollé el pipeline de compilación web con Emscripten/WASM, la sincronización del sistema de archivos virtual en <code>IndexedDB</code>, el gestor de recursos en navegador y las especificaciones de restauración y expansión.</span>
-              </div>
-              <div class="core-meta-item">
-                <span data-lang="en"><strong>Technologies:</strong> C++, Emscripten, WebAssembly (WASM), SDL2, WebGL / OpenGL ES 2.0, IndexedDB, and JavaScript.</span>
-                <span data-lang="es"><strong>Tecnologías:</strong> C++, Emscripten, WebAssembly (WASM), SDL2, WebGL / OpenGL ES 2.0, IndexedDB y JavaScript.</span>
-              </div>
-              <div class="core-meta-item">
-                <span data-lang="en"><strong>Status:</strong> Functional browser build deployed on GitHub Pages. Custom content expansion modules (<em>Restoration Layer</em> / <em>Tristram Invasion</em>) are documented as architectural designs in progress.</span>
-                <span data-lang="es"><strong>Estado:</strong> Build funcional en navegador desplegado en GitHub Pages. Los módulos de expansión de contenido (<em>Restoration Layer</em> / <em>Tristram Invasion</em>) se encuentran en etapa de especificación y desarrollo incremental.</span>
-              </div>
-            </div>
-
-            <!-- Expandable 3-Level Verification Accordion -->
-            <details class="tech-accordion purple-accent">
-              <summary>
-                <span data-lang="en">Technical Summary — Working · Built · Exploratory Scope</span>
-                <span data-lang="es">Resumen Técnico — Qué funciona · Qué desarrollé · En exploración</span>
-              </summary>
-              <div class="tech-accordion-body">
-                <div>
-                  <span data-lang="en"><strong>1. What is working:</strong> Native C++ engine running in browser via WebAssembly and WebGL, client-side MPQ loader (supporting shareware demo or user-supplied retail data), and persistent savegame/configuration storage in <code>IndexedDB</code>.</span>
-                  <span data-lang="es"><strong>1. Qué está funcionando:</strong> Ejecución del motor C++ en navegador vía WebAssembly y WebGL, cargador de archivos MPQ en cliente (compatible con versión shareware o datos provistos por el usuario) y guardado persistente en <code>IndexedDB</code>.</span>
-                </div>
-                <div>
-                  <span data-lang="en"><strong>2. What I built:</strong> WebAssembly packaging workflow, browser storage persistence bridge, touch/gamepad web integration, cross-save compatibility handling, and technical expansion specifications.</span>
-                  <span data-lang="es"><strong>2. Qué desarrollé concretamente:</strong> Flujo de empaquetado WebAssembly, puente de persistencia en almacenamiento del navegador, adaptación de controles web/táctiles, compatibilidad de partidas y especificaciones de expansión.</span>
-                </div>
-                <div>
-                  <span data-lang="en"><strong>3. Exploratory / Limitations:</strong> Custom expansion campaigns and experimental rendering studies are currently architectural prototypes not yet merged into the live demo binary.</span>
-                  <span data-lang="es"><strong>3. En exploración / Limitaciones:</strong> Las campañas de expansión propias y estudios de renderizado experimental están documentados a nivel de prototipo arquitectónico y aún no integrados en el binario público.</span>
-                </div>
-              </div>
-            </details>
-
-            <!-- Action Buttons -->
-            <div style="display: flex; gap: 12px; align-items: center; flex-wrap: wrap;">
-              <a
-                href="https://ifernandez89.github.io/DevilutionX/?force_desktop=1"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="w3-button tag-text wasm-btn-primary"
-              >
-                <span data-lang="en">🎮 Launch Browser Build ↗</span>
-                <span data-lang="es">🎮 Ejecutar en Navegador ↗</span>
-              </a>
-              <a
-                href="https://github.com/ifernandez89/DevilutionX"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="w3-button tag-text wasm-btn-secondary"
-              >
-                <i class="fa fa-github" aria-hidden="true"></i>
-                <span data-lang="en">Repository ↗</span>
-                <span data-lang="es">Repositorio ↗</span>
-              </a>
-            </div>
-          </div>
-
-          <div class="wasm-col-media">
-            <div class="wasm-frame">
-              <div class="gallery-main-img item" style="position: relative; border-radius: 14px; overflow: hidden; border: 1px solid rgba(186, 85, 211, 0.3); box-shadow: 0 16px 48px rgba(0, 0, 0, 0.6), 0 0 40px rgba(186, 85, 211, 0.15);">
-                <img
-                  src="fotos/nightmare.jpg"
-                  id="nightmareMainImage"
-                  alt="NIGHTMARE DevilutionX WebAssembly Browser Build"
-                  style="width: 100%; display: block;"
-                />
-                <div style="
-                  position: absolute;
-                  bottom: 0;
-                  left: 0;
-                  right: 0;
-                  padding: 10px 14px;
-                  background: linear-gradient(180deg, transparent 0%, rgba(5, 7, 15, 0.92) 100%);
-                  display: flex;
-                  justify-content: space-between;
-                  align-items: center;
-                ">
-                  <span style="font-family: 'Inter', sans-serif; font-size: 0.76rem; color: #55efc4; letter-spacing: 1px; font-weight: 600;">
-                    ● WEBASSEMBLY RUNTIME
-                  </span>
-                  <span style="font-family: 'IBM Plex Sans', sans-serif; font-size: 0.75rem; color: #c988f7;">
-                    C++ · SDL2 · IndexedDB
-                  </span>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-
-    <!-- ============================================================================================ -->
-    <!-- SECTION 02 — RESEARCH & EXPERIMENTS (04. SCIENTIFIC LAB · 05. RETRO HUB) -->
-    <!-- ============================================================================================ -->
-    <section class="research-lab-section" id="research-lab">
-      <div class="section-header-dark">
-        <span class="section-kicker-dark">
-          <span data-lang="en">02 · RESEARCH &amp; EXPERIMENTS</span>
-          <span data-lang="es">02 · INVESTIGACIÓN Y EXPERIMENTOS</span>
-        </span>
-        <h2 class="section-title-dark">
-          <span data-lang="en">Hardware Instrumentation &amp; Browser Systems Research</span>
-          <span data-lang="es">Instrumentación Física e Investigación de Sistemas</span>
-        </h2>
-        <p class="section-subtitle-dark">
-          <span data-lang="en">
-            Experimental laboratories connecting physical sensor telemetry, real-time visualization, and low-level browser memory persistence.
-          </span>
-          <span data-lang="es">
-            Laboratorios experimentales que conectan telemetría de sensores físicos, visualización en tiempo real y persistencia de memoria de bajo nivel en navegador.
-          </span>
+    <div class="folio-band secondary" id="explorations">
+      <div class="folio-inner">
+        <p class="eyebrow">2026</p>
+        <h2><span data-lang="en">Other projects</span>
+          <span data-lang="es">Otros proyectos</span></h2>
+        <article id="research-lab">
+          <h3><a href="https://github.com/ifernandez89/archeoscopeOrigins/tree/main/benchmarks/tf-002">ArcheoScope Origins ↗</a></h3>
+                  <p class="project-copy">
+          <span data-lang="en">I separated the original Python backend from the 3D project to compare satellite observations. In Tenerife, none of the 61 areas flagged by the initial survey met the criteria for collecting more data.</span>
+          <span data-lang="es">Separé el backend original en Python del proyecto 3D para comparar imágenes satelitales. En Tenerife, ninguna de las 61 áreas que señaló el primer filtro cumplió los criterios para seguir reuniendo datos.</span>
         </p>
-      </div>
-
-      <div class="compact-lab-grid">
-        <!-- 04. JarBees Scientific Lab -->
-        <article class="compact-lab-card">
-          <div class="lab-card-top">
-            <span class="lab-status-badge">
-              <span data-lang="en">04 · Research · In Development</span>
-              <span data-lang="es">04 · Investigación · En Desarrollo</span>
-            </span>
-          </div>
-          <h3 class="lab-card-title">JarBees Scientific Lab</h3>
-          <p class="lab-card-domains">
-            <span data-lang="en">Physical Computing · Sensor Telemetry · Real-Time Visualization · Three.js</span>
-            <span data-lang="es">Physical Computing · Telemetría de Sensores · Visualización en Tiempo Real · Three.js</span>
-          </p>
-          <p class="lab-card-desc">
-            <span data-lang="en">
-              Experimental instrumentation workspace that uses an Android mobile device as a physical sensor node to acquire, visualize, and record 3-axis geomagnetic and inertial telemetry in real time.
-            </span>
-            <span data-lang="es">
-              Entorno experimental de instrumentación que utiliza un dispositivo móvil Android como nodo físico de sensores para adquirir, visualizar y registrar telemetría geomagnética e inercial triaxial en tiempo real.
-            </span>
-          </p>
-
-          <details class="tech-accordion">
-            <summary>
-              <span data-lang="en">Technical Details — Working · Built · Exploratory Scope</span>
-              <span data-lang="es">Detalles Técnicos — Qué funciona · Qué desarrollé · En exploración</span>
-            </summary>
-            <div class="tech-accordion-body">
-              <div>
-                <span data-lang="en"><strong>1. What is working:</strong> Real-time sensor acquisition bridges (via USB/ADB, Phyphox telemetry, and Web Sensor APIs), low-latency WebSocket streaming, 3D magnetic induction vector and 4-channel oscilloscope visualization with Earth-field tare calibration, and timestamped CSV logging tagged by experimental hypothesis.</span>
-                <span data-lang="es"><strong>1. Qué está funcionando:</strong> Puentes de adquisición de sensores en tiempo real (vía USB/ADB, telemetría Phyphox y Web Sensor APIs), streaming por WebSockets, visualización 3D del vector magnético y osciloscopio de 4 canales con tara de campo terrestre, y exportación de series CSV etiquetadas por hipótesis.</span>
-              </div>
-              <div>
-                <span data-lang="en"><strong>2. What I built:</strong> Node.js and Python sensor acquisition bridges, WebSocket telemetry server with sampling frequency/jitter metrics, and the Three.js + HTML5 Canvas diagnostic interface.</span>
-                <span data-lang="es"><strong>2. Qué desarrollé concretamente:</strong> Puentes de adquisición en Node.js y Python, servidor de telemetría WebSocket con cálculo de frecuencia efectiva y jitter, e interfaz de diagnóstico en Three.js y Canvas 2D.</span>
-              </div>
-              <div>
-                <span data-lang="en"><strong>3. Exploratory / Boundaries:</strong> Based on consumer mobile MEMS sensors suited for near-field trend detection rather than certified metrology. Automated LLM dataset interpretation and acoustic/resonance studies remain future research lines.</span>
-                <span data-lang="es"><strong>3. En exploración / Límites:</strong> Basado en sensores MEMS móviles de consumo orientados a detección de tendencias de campo cercano y no a metrología certificada. La interpretación automática por IA y los estudios de resonancia permanecen como líneas futuras.</span>
-              </div>
-            </div>
-          </details>
-
-          <div class="lab-tag-row">
-            <span class="lab-tech-pill">Node.js</span>
-            <span class="lab-tech-pill">Python</span>
-            <span class="lab-tech-pill">ADB / Phyphox</span>
-            <span class="lab-tech-pill">WebSockets</span>
-            <span class="lab-tech-pill">Three.js</span>
-            <span class="lab-tech-pill">CSV Telemetry</span>
-          </div>
-
-          <div class="lab-card-actions">
-            <a
-              href="https://github.com/ifernandez89/productos_crud_bkd/tree/main/scientific-lab"
-              target="_blank"
-              rel="noopener noreferrer"
-              class="btn-interact btn-interact-dark"
-              style="margin-top: 0; text-decoration: none;"
-            >
-              <i class="fa fa-github" aria-hidden="true"></i>
-              <span data-lang="en">Lab Source Code ↗</span>
-              <span data-lang="es">Código del Laboratorio ↗</span>
-            </a>
-          </div>
         </article>
-
-        <!-- 05. Retro Hub -->
-        <article class="compact-lab-card" data-project="retrohub">
-          <div class="lab-card-top">
-            <span class="lab-status-badge">
-              <span data-lang="en">05 · Technical Research · Functional</span>
-              <span data-lang="es">05 · Investigación Técnica · Funcional</span>
-            </span>
-          </div>
-          <h3 class="lab-card-title">Retro Hub</h3>
-          <p class="lab-card-domains">
-            <span data-lang="en">WebAssembly · Multi-System Emulation · Browser Storage · Input Debugging</span>
-            <span data-lang="es">WebAssembly · Emulación Multi-Sistema · Almacenamiento Web · Depuración de Periféricos</span>
-          </p>
-          <p class="lab-card-desc">
-            <span data-lang="en">
-              Browser-based WebAssembly emulation environment focused on solving bidirectional client-side save memory persistence (<code>SRAM</code> to <code>IndexedDB</code>), clean CPU state initialization across cores, and educational hardware input debugging.
-            </span>
-            <span data-lang="es">
-              Entorno de emulación WebAssembly en navegador enfocado en resolver la persistencia bidireccional de memoria en cliente (<code>SRAM</code> a <code>IndexedDB</code>), la inicialización limpia de estado de CPU entre consolas y la depuración de periféricos educativos.
-            </span>
-          </p>
-
-          <details class="tech-accordion">
-            <summary>
-              <span data-lang="en">Technical Details — Working · Built · Exploratory Scope</span>
-              <span data-lang="es">Detalles Técnicos — Qué funciona · Qué desarrollé · En exploración</span>
-            </summary>
-            <div class="tech-accordion-body">
-              <div>
-                <span data-lang="en"><strong>1. What is working:</strong> Browser WebAssembly runners for classic 8-bit/16-bit/32-bit architectures and Tiny Core Linux, unified touch/gamepad controls, persistent <code>IndexedDB</code> SRAM synchronization, and a real-time keyboard matrix visual debugger for educational computer cartridges (<em>PC Vivaz</em>).</span>
-                <span data-lang="es"><strong>1. Qué está funcionando:</strong> Ejecución en navegador mediante cores WebAssembly de arquitecturas clásicas y Tiny Core Linux, controles táctiles/gamepad unificados, sincronización persistente de SRAM en <code>IndexedDB</code> y debugger visual en tiempo real de matriz de teclado para cartuchos educativos (<em>PC Vivaz</em>).</span>
-              </div>
-              <div>
-                <span data-lang="en"><strong>2. What I built:</strong> Bidirectional <code>IndexedDB</code> SRAM persistence engine, clean ROM boot workflow preventing CPU spin-locks on state transitions, educational keyboard matrix debugger, and unified cross-runner navigation HUD.</span>
-                <span data-lang="es"><strong>2. Qué desarrollé concretamente:</strong> Motor de persistencia bidireccional de SRAM en <code>IndexedDB</code>, flujo de arranque limpio de memoria para prevenir bloqueos de CPU al cambiar de estado, debugger visual de matriz de teclado educativo e interfaz unificada de navegación.</span>
-              </div>
-              <div>
-                <span data-lang="en"><strong>3. Scope notes:</strong> Currently hosted within the Emscripten packaging tree of the WebAssembly runtime repository rather than a standalone repo.</span>
-                <span data-lang="es"><strong>3. Notas de alcance:</strong> Actualmente alojado dentro del árbol de empaquetado Emscripten del repositorio WebAssembly principal.</span>
-              </div>
-            </div>
-          </details>
-
-          <div class="lab-tag-row">
-            <span class="lab-tech-pill">WebAssembly</span>
-            <span class="lab-tech-pill">Libretro / EmulatorJS</span>
-            <span class="lab-tech-pill">IndexedDB SRAM</span>
-            <span class="lab-tech-pill">Input Matrix Debugger</span>
-            <span class="lab-tech-pill">JavaScript</span>
-          </div>
-
-          <div class="lab-card-actions">
-            <a
-              href="https://ifernandez89.github.io/DevilutionX/gens/index.html"
-              target="_blank"
-              rel="noopener noreferrer"
-              class="btn-interact"
-              style="margin-top: 0; text-decoration: none;"
-            >
-              <span data-lang="en">🕹️ Launch Retro Hub ↗</span>
-              <span data-lang="es">🕹️ Abrir Retro Hub ↗</span>
-            </a>
-            <a
-              href="https://github.com/ifernandez89/DevilutionX/tree/master/Packaging/emscripten"
-              target="_blank"
-              rel="noopener noreferrer"
-              class="btn-interact btn-interact-dark"
-              style="margin-top: 0; text-decoration: none;"
-            >
-              <i class="fa fa-github" aria-hidden="true"></i>
-              <span data-lang="en">Source Tree ↗</span>
-              <span data-lang="es">Código Fuente ↗</span>
-            </a>
-          </div>
-        </article>
-      </div>
-    </section>
-
-    <!-- ============================================================================================ -->
-    <!-- SECTION 03 — TECHNICAL EXPLORATIONS (06. OBJECT LAB · 07. JARBEESMOTION) -->
-    <!-- ============================================================================================ -->
-    <section class="explorations-section" id="explorations">
-      <div class="section-header-dark">
-        <span class="section-kicker-dark">
-          <span data-lang="en">03 · TECHNICAL EXPLORATIONS</span>
-          <span data-lang="es">03 · EXPLORACIONES TÉCNICAS</span>
-        </span>
-        <h2 class="section-title-dark">
-          <span data-lang="en">Computational Geometry &amp; Cross-Environment Bridges</span>
-          <span data-lang="es">Geometría Computacional y Puentes entre Entornos</span>
-        </h2>
-        <p class="section-subtitle-dark">
-          <span data-lang="en">
-            Focused prototypes exploring parametric 3D object validation, procedural audio, and Web-to-Windows desktop integration.
-          </span>
-          <span data-lang="es">
-            Prototipos enfocados en validación de geometría paramétrica 3D, síntesis de audio procedural e integración entre aplicaciones web y escritorio Windows.
-          </span>
+        <article>
+          <h3><a href="https://github.com/ifernandez89/WorldRadio">WorldRadio ↗</a> · <a href="https://github.com/ifernandez89/AetherWalls">AetherWalls ↗</a></h3>
+                  <p class="project-copy">
+          <span data-lang="en">I used Web Audio to make WebGL scenes respond to local music and compatible radio streams. I then adapted those scenes for Android live wallpapers using Kotlin and OpenGL ES.</span>
+          <span data-lang="es">Usé Web Audio para que las escenas WebGL respondan a la música local y a las emisoras compatibles. Después adapté esas escenas como fondos animados de Android con Kotlin y OpenGL ES.</span>
         </p>
-      </div>
-
-      <div class="compact-lab-grid">
-        <!-- 06. JarBees Object Lab -->
-        <article class="compact-lab-card" data-project="objectlab">
-          <div class="lab-card-top">
-            <span class="lab-status-badge">
-              <span data-lang="en">06 · Technical Exploration · Prototype</span>
-              <span data-lang="es">06 · Exploración Técnica · Prototipo</span>
-            </span>
-          </div>
-          <h3 class="lab-card-title">JarBees Object Lab</h3>
-          <p class="lab-card-domains">
-            <span data-lang="en">Parametric 3D · Physical Validation · Procedural Web Audio · Blender Python</span>
-            <span data-lang="es">Geometría Paramétrica 3D · Validación Física · Web Audio Procedural · Blender Python</span>
-          </p>
-          <p class="lab-card-desc">
-            <span data-lang="en">
-              3D workbench for generating decomposed objects from parametric JSON definitions, featuring continuous exploded-view inspection, center-of-gravity stability checks, ergonomic validation, and headless 3D asset conversion pipelines.
-            </span>
-            <span data-lang="es">
-              Banco de pruebas 3D para generar objetos despiezados desde definiciones JSON paramétricas, con vista explotada continua, validación de estabilidad física por centro de gravedad, chequeo ergonómico y pipelines de conversión de activos 3D.
-            </span>
-          </p>
-
-          <details class="tech-accordion">
-            <summary>
-              <span data-lang="en">Technical Details — Working · Built · Exploratory Scope</span>
-              <span data-lang="es">Detalles Técnicos — Qué funciona · Qué desarrollé · En exploración</span>
-            </summary>
-            <div class="tech-accordion-body">
-              <div>
-                <span data-lang="en"><strong>1. What is working:</strong> Parametric JSON-to-Three.js mesh builder with exploded views, static stability and ergonomic clearance validator, zero-sample Web Audio DSP tactile sound synthesis, and headless Python scripts for Blender and binary model conversion.</span>
-                <span data-lang="es"><strong>1. Qué está funcionando:</strong> Generador de mallas Three.js desde JSON paramétrico con vista explotada, validador de estabilidad estática y despeje ergonómico, síntesis sonora táctil por DSP en Web Audio y scripts Python headless para Blender y conversión de formatos binarios.</span>
-              </div>
-              <div>
-                <span data-lang="en"><strong>2. What I built:</strong> Geometry stability/ergonomics validator, procedural mesh/collider builder, Web Audio DSP synthesizer, and Python automation scripts for <code>.blend</code>/<code>.glb</code> asset generation.</span>
-                <span data-lang="es"><strong>2. Qué desarrollé concretamente:</strong> Validador geométrico de estabilidad y ergonomía, constructor procedural de mallas y colisionadores, sintetizador DSP en Web Audio y scripts de automatización en Python para generación de activos <code>.blend</code>/<code>.glb</code>.</span>
-              </div>
-              <div>
-                <span data-lang="en"><strong>3. Exploratory / Scope:</strong> Phase 1 prototype integrated inside the <code>Jarbees_the_game</code> sandbox; extending the parametric schema to articulated multi-joint assemblies is the next step.</span>
-                <span data-lang="es"><strong>3. En exploración / Alcance:</strong> Prototipo de Fase 1 integrado en el entorno <code>Jarbees_the_game</code>; la ampliación del esquema paramétrico hacia ensamblajes mecánicos articulados es el siguiente paso proyectado.</span>
-              </div>
-            </div>
-          </details>
-
-          <div class="lab-tag-row">
-            <span class="lab-tech-pill">TypeScript</span>
-            <span class="lab-tech-pill">Three.js / R3F</span>
-            <span class="lab-tech-pill">Web Audio DSP</span>
-            <span class="lab-tech-pill">Python (Blender bpy)</span>
-            <span class="lab-tech-pill">GLTF / GLB</span>
-          </div>
-
-          <div class="lab-card-actions">
-            <a
-              href="https://ifernandez89.github.io/Jarbees_the_game/"
-              target="_blank"
-              rel="noopener noreferrer"
-              class="btn-interact"
-              style="margin-top: 0; text-decoration: none;"
-            >
-              <span data-lang="en">🧊 Live Sandbox ↗</span>
-              <span data-lang="es">🧊 Abrir Sandbox ↗</span>
-            </a>
-            <a
-              href="https://github.com/ifernandez89/Jarbees_the_game"
-              target="_blank"
-              rel="noopener noreferrer"
-              class="btn-interact btn-interact-dark"
-              style="margin-top: 0; text-decoration: none;"
-            >
-              <i class="fa fa-github" aria-hidden="true"></i>
-              <span data-lang="en">Repository ↗</span>
-              <span data-lang="es">Repositorio ↗</span>
-            </a>
-          </div>
         </article>
-
-        <!-- 07. JarBeesMotion -->
-        <article class="compact-lab-card" data-project="motion">
-          <div class="lab-card-top">
-            <span class="lab-status-badge">
-              <span data-lang="en">07 · Technical Exploration · Functional Prototype</span>
-              <span data-lang="es">07 · Exploración Técnica · Prototipo Funcional</span>
-            </span>
-          </div>
-          <h3 class="lab-card-title">JarBeesMotion</h3>
-          <p class="lab-card-domains">
-            <span data-lang="en">Web-to-Desktop Integration · Mobile PWA · C# / .NET · Windows Input Bridge</span>
-            <span data-lang="es">Integración Web-Escritorio · PWA Móvil · C# / .NET · Puente Nativo Windows</span>
-          </p>
-          <p class="lab-card-desc">
-            <span data-lang="en">
-              Cross-environment remote input prototype that bridges a mobile Progressive Web App (multi-touch trackpad and virtual keyboard) with desktop cursor and keyboard control through a native Windows / .NET host application.
-            </span>
-            <span data-lang="es">
-              Prototipo de control remoto entre entornos que conecta una aplicación web progresiva móvil (trackpad multitáctil y teclado virtual) con el control de cursor y teclado de escritorio mediante una aplicación host nativa en Windows / .NET.
-            </span>
-          </p>
-
-          <details class="tech-accordion">
-            <summary>
-              <span data-lang="en">Technical Details — Working · Built · Exploratory Scope</span>
-              <span data-lang="es">Detalles Técnicos — Qué funciona · Qué desarrollé · En exploración</span>
-            </summary>
-            <div class="tech-accordion-body">
-              <div>
-                <span data-lang="en"><strong>1. What is working:</strong> Mobile PWA client with touch gesture recognition (pointer movement, clicks, drag, two-finger scroll, Unicode keyboard) communicating over encrypted local WebSockets with a C# / .NET 8 desktop host.</span>
-                <span data-lang="es"><strong>1. Qué está funcionando:</strong> Cliente PWA móvil con detección de gestos táctiles (movimiento de puntero, clics, arrastre, scroll a dos dedos y teclado Unicode) comunicado por WebSockets locales con un host de escritorio en C# / .NET 8.</span>
-              </div>
-              <div>
-                <span data-lang="en"><strong>2. What I built:</strong> Both the Next.js mobile PWA interface and the native C# / .NET Windows bridge integrating low-level Win32 input synthesis, session pairing controls, and safe disconnect handling.</span>
-                <span data-lang="es"><strong>2. Qué desarrollé concretamente:</strong> Tanto la interfaz móvil PWA en Next.js como el puente nativo en C# / .NET para Windows integrando síntesis de entrada Win32 de bajo nivel, control de sesión y liberación segura ante desconexiones.</span>
-              </div>
-              <div>
-                <span data-lang="en"><strong>3. Exploratory / Limitations:</strong> Scoped for local network (LAN) use within standard desktop sessions. Inertial gyroscope air-mouse control remains on the roadmap.</span>
-                <span data-lang="es"><strong>3. En exploración / Limitaciones:</strong> Diseñado para uso en red local (LAN) dentro de sesiones de escritorio estándar. El control inercial por giroscopio permanece proyectado en la hoja de ruta.</span>
-              </div>
-            </div>
-          </details>
-
-          <div class="lab-tag-row">
-            <span class="lab-tech-pill">C# / .NET 8</span>
-            <span class="lab-tech-pill">Win32 Input API</span>
-            <span class="lab-tech-pill">Next.js PWA</span>
-            <span class="lab-tech-pill">TypeScript</span>
-            <span class="lab-tech-pill">WebSockets</span>
-          </div>
-
-          <div class="lab-card-actions">
-            <a
-              href="https://ifernandez89.github.io/JarbeesMotion/"
-              target="_blank"
-              rel="noopener noreferrer"
-              class="btn-interact"
-              style="margin-top: 0; text-decoration: none;"
-            >
-              <span data-lang="en">📱 PWA Interface ↗</span>
-              <span data-lang="es">📱 Interfaz PWA ↗</span>
-            </a>
-            <a
-              href="https://github.com/ifernandez89/JarbeesMotion"
-              target="_blank"
-              rel="noopener noreferrer"
-              class="btn-interact btn-interact-dark"
-              style="margin-top: 0; text-decoration: none;"
-            >
-              <i class="fa fa-github" aria-hidden="true"></i>
-              <span data-lang="en">Repository ↗</span>
-              <span data-lang="es">Repositorio ↗</span>
-            </a>
-          </div>
-        </article>
-      </div>
-    </section>
-
-    <!-- ============================================================================================ -->
-    <!-- SECTION 04 — PROFESSIONAL EXPERIENCE & PUBLIC SECTOR PROJECTS (SOBER & INSTITUTIONAL) -->
-    <!-- ============================================================================================ -->
-    <section class="experience-section" id="experience">
-      <h2 class="works-section-title">
-        <span data-lang="en">Professional Experience &amp; Public Sector Projects</span>
-        <span data-lang="es">Experiencia Profesional y Proyectos en el Sector Público</span>
-      </h2>
-      <p class="works-section-subtitle">
-        <span data-lang="en">
-          Applied software development and technical collaboration within municipal public administration
-        </span>
-        <span data-lang="es">
-          Desarrollo de software aplicado y colaboración técnica en el ámbito de la administración pública municipal
-        </span>
-      </p>
-
-      <div class="works-grid" style="max-width: 1080px; margin: 0 auto;">
-        <!-- 08. SIGAP -->
-        <article class="work-card">
-          <div class="work-card-body" style="padding: 28px;">
-            <span class="public-sector-role-badge">
-              <span data-lang="en">08 · Professional Project · Historical Development</span>
-              <span data-lang="es">08 · Proyecto Profesional · Desarrollo Histórico</span>
-            </span>
-            <div class="public-sector-header">
-              <div class="public-sector-icon" aria-hidden="true">
-                <i class="fa fa-map-marker"></i>
-              </div>
-              <div>
-                <h3 class="work-card-title" style="margin-bottom: 2px; font-size: 1.2rem;">
-                  SIGAP — Public Lighting Management
-                </h3>
-                <p class="work-card-meta" style="margin-bottom: 0;">
-                  <span data-lang="en">Municipalidad de Paraná · Public Lighting Area</span>
-                  <span data-lang="es">Municipalidad de Paraná · Área de Alumbrado Público</span>
-                </p>
-              </div>
-            </div>
-
-            <p class="work-card-desc" style="font-size: 0.92rem; line-height: 1.7; margin-top: 10px;">
-              <span data-lang="en">
-                Development of a software solution oriented toward managing technical information, georeferenced records, and operational processes linked to the Public Lighting area.
-              </span>
-              <span data-lang="es">
-                Desarrollo de una solución informática orientada a la gestión de información técnica, registros georreferenciados y procesos vinculados al área de Alumbrado Público.
-              </span>
-            </p>
-
-            <div style="margin-top: 14px; padding-top: 12px; border-top: 1px solid #e6eef5; font-size: 0.86rem; color: #3a5060; line-height: 1.6;">
-              <p style="margin-bottom: 6px;">
-                <span data-lang="en"><strong>Participation:</strong> System development and relational/spatial data modeling carried out within the framework of my municipal functions.</span>
-                <span data-lang="es"><strong>Participación:</strong> Desarrollo del sistema y modelado de datos relacional/espacial realizado en el marco de mis funciones en el municipio.</span>
-              </p>
-              <p style="color: #6a7f90; font-size: 0.8rem; font-style: italic;">
-                <span data-lang="en">Note: Presented as historical professional development experience; continuity or subsequent institutional adoption is unconfirmed.</span>
-                <span data-lang="es">Nota: Presentado como experiencia histórica de desarrollo profesional; su continuidad posterior no se encuentra confirmada.</span>
-              </p>
-            </div>
-
-            <div style="display: flex; flex-wrap: wrap; gap: 6px; margin-top: 16px">
-              <span class="tag-text" style="background: #eaf1f7; color: #2a6496; border-radius: 4px; padding: 3px 9px; font-size: 72%;">Java</span>
-              <span class="tag-text" style="background: #eaf1f7; color: #2a6496; border-radius: 4px; padding: 3px 9px; font-size: 72%;">PostgreSQL / PostGIS</span>
-              <span class="tag-text" style="background: #eaf1f7; color: #2a6496; border-radius: 4px; padding: 3px 9px; font-size: 72%;">QGIS</span>
-              <span class="tag-text" style="background: #eaf1f7; color: #2a6496; border-radius: 4px; padding: 3px 9px; font-size: 72%;">Spatial Data Modeling</span>
-            </div>
-          </div>
-        </article>
-
-        <!-- 09. Innovation & Digital Transformation — TDI / GEDO -->
-        <article class="work-card">
-          <div class="work-card-body" style="padding: 28px;">
-            <span class="public-sector-role-badge">
-              <span data-lang="en">09 · Professional Collaboration · Public Sector</span>
-              <span data-lang="es">09 · Colaboración Profesional · Sector Público</span>
-            </span>
-            <div class="public-sector-header">
-              <div class="public-sector-icon" aria-hidden="true">
-                <i class="fa fa-sitemap"></i>
-              </div>
-              <div>
-                <h3 class="work-card-title" style="margin-bottom: 2px; font-size: 1.2rem;">
-                  <span data-lang="en">Innovation &amp; Digital Transformation — TDI / GEDO</span>
-                  <span data-lang="es">Innovación y Transformación Digital — TDI / GEDO</span>
-                </h3>
-                <p class="work-card-meta" style="margin-bottom: 0;">
-                  <span data-lang="en">Municipalidad de Paraná · Public Innovation &amp; Digital Transformation</span>
-                  <span data-lang="es">Municipalidad de Paraná · Innovación Pública y Transformación Digital</span>
-                </p>
-              </div>
-            </div>
-
-            <p class="work-card-desc" style="font-size: 0.92rem; line-height: 1.7; margin-top: 10px;">
-              <span data-lang="en">
-                Collaboration in Public Innovation and Digital Transformation initiatives linked to administrative processes, digital management tools, and municipal modernization.
-              </span>
-              <span data-lang="es">
-                Colaboración en iniciativas de Innovación Pública y Transformación Digital vinculadas a procesos administrativos, herramientas digitales y modernización de la gestión municipal.
-              </span>
-            </p>
-
-            <div style="margin-top: 14px; padding-top: 12px; border-top: 1px solid #e6eef5; font-size: 0.86rem; color: #3a5060; line-height: 1.6;">
-              <p style="margin-bottom: 6px;">
-                <span data-lang="en"><strong>Participation:</strong> Technical collaboration from the Public Innovation and Digital Transformation area, supporting process analysis, electronic official documents (<code>GEDO</code>), and operational adoption across municipal teams.</span>
-                <span data-lang="es"><strong>Participación:</strong> Colaboración técnica desde el área de Innovación Pública y Transformación Digital, acompañando el relevamiento de circuitos administrativos, documentos electrónicos oficiales (<code>GEDO</code>) y adopción operativa.</span>
-              </p>
-            </div>
-
-            <div style="display: flex; flex-wrap: wrap; gap: 6px; margin-top: 16px">
-              <span class="tag-text" style="background: #eaf1f7; color: #2a6496; border-radius: 4px; padding: 3px 9px; font-size: 72%;">Digital Government</span>
-              <span class="tag-text" style="background: #eaf1f7; color: #2a6496; border-radius: 4px; padding: 3px 9px; font-size: 72%;">GEDO / Administrative Workflows</span>
-              <span class="tag-text" style="background: #eaf1f7; color: #2a6496; border-radius: 4px; padding: 3px 9px; font-size: 72%;">Process Modernization</span>
-            </div>
-          </div>
-        </article>
-      </div>
-    </section>
-
-    <!-- ============================================================================================ -->
-    <!-- SECTION 05 — SELECTED PERSONAL WORK & WEB PROTOTYPES -->
-    <!-- ============================================================================================ -->
-    <section class="ecosystem-section" id="ecosystem">
-      <h2 class="works-section-title">
-        <span data-lang="en">Selected Personal Work &amp; Web Prototypes</span>
-        <span data-lang="es">Proyectos Personales Seleccionados y Prototipos Web</span>
-      </h2>
-      <p class="works-section-subtitle">
-        <span data-lang="en">
-          Game scripting, automation tooling, and standalone web interfaces
-        </span>
-        <span data-lang="es">
-          Scripting de videojuegos, herramientas de automatización e interfaces web independientes
-        </span>
-      </p>
-
-      <div class="works-grid">
-        <!-- 10. CS 1.6 Config & Modding -->
-        <div class="work-card">
-          <div class="work-card-body" style="padding: 24px;">
-            <span class="public-sector-role-badge">
-              <span data-lang="en">10 · Personal Project · Scripting &amp; Modding</span>
-              <span data-lang="es">10 · Proyecto Personal · Scripting y Modding</span>
-            </span>
-            <h3 class="work-card-title">Counter-Strike 1.6 — Custom Scripting &amp; Setup</h3>
-            <p class="work-card-meta">
-              <span data-lang="en">AMX Mod X (Pawn) · Camera &amp; HUD Customization · PowerShell</span>
-              <span data-lang="es">AMX Mod X (Pawn) · Cámara y HUD Personalizado · PowerShell</span>
-            </p>
-            <p class="work-card-desc">
-              <span data-lang="en">
-                Custom configuration, scripting, and automation pack for <em>Counter-Strike 1.6</em>. Includes a custom wave-survival plugin written in <strong>Pawn (AMX Mod X)</strong> with economy and perk mechanics, a 3D over-the-shoulder camera adaptation, custom tactical menus, and an automated PowerShell installer with backup support.
-              </span>
-              <span data-lang="es">
-                Pack de configuración, scripting y automatización para <em>Counter-Strike 1.6</em>. Incluye un plugin propio de supervivencia por oleadas escrito en <strong>Pawn (AMX Mod X)</strong> con sistema de economía, adaptación de cámara 3D sobre el hombro, menú táctico personalizado e instalador automatizado en PowerShell con respaldo seguro.
-              </span>
-            </p>
-            <div style="display: flex; flex-wrap: wrap; gap: 4px; margin-top: 12px; margin-bottom: 12px;">
-              <span class="tag-text" style="background: #eaf1f7; color: #2a6496; border-radius: 4px; padding: 2px 8px; font-size: 70%;">Pawn (AMX Mod X)</span>
-              <span class="tag-text" style="background: #eaf1f7; color: #2a6496; border-radius: 4px; padding: 2px 8px; font-size: 70%;">GoldSrc Scripting</span>
-              <span class="tag-text" style="background: #eaf1f7; color: #2a6496; border-radius: 4px; padding: 2px 8px; font-size: 70%;">PowerShell</span>
-            </div>
-            <div style="display: flex; gap: 8px; flex-wrap: wrap; margin-top: auto; align-items: center;">
-              <a
-                href="https://github.com/ifernandez89/cs16-config"
-                class="work-card-link"
-                style="margin-top: 0;"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                <i class="fa fa-github"></i>
-                <span data-lang="en">Repository ↗</span>
-                <span data-lang="es">Repositorio ↗</span>
-              </a>
-              <a href="https://cafecito.app/ifernandez89" target="_blank" rel="noopener noreferrer" class="work-card-link" style="margin-top: 0;"><span aria-hidden="true">&#9749;</span> Cafecito</a>
-            </div>
-          </div>
-        </div>
-
-        <!-- Plantas Medicinales -->
-        <div class="work-card" data-project="plantas">
-          <div class="work-card-media" style="position: relative; height: 200px; overflow: hidden; background: #0a1525;">
-            <img
-              src="fotos/Plantas Medicinales/screenshots/portfolio-home-desktop.png"
-              id="plantasMainImage"
-              alt="Plantas Medicinales Home"
-              style="width: 100%; height: 100%; object-fit: cover; display: block;"
-            />
-            <div class="gallery-thumbs" style="position: absolute; bottom: 8px; left: 8px; right: 8px; display: flex; gap: 4px; justify-content: center; z-index: 10;">
-              <img
-                src="fotos/Plantas Medicinales/screenshots/portfolio-home-desktop.png"
-                class="thumb-img active"
-                style="width: 36px; height: 24px; border-radius: 4px; box-shadow: 0 2px 4px rgba(0,0,0,0.5); opacity: 0.85;"
-                onclick="setProjectImage('plantas', 'fotos/Plantas Medicinales/screenshots/portfolio-home-desktop.png', this)"
-                alt="Plantas Home"
-              />
-              <img
-                src="fotos/Plantas Medicinales/screenshots/portfolio-list-desktop.png"
-                class="thumb-img"
-                style="width: 36px; height: 24px; border-radius: 4px; box-shadow: 0 2px 4px rgba(0,0,0,0.5); opacity: 0.85;"
-                onclick="setProjectImage('plantas', 'fotos/Plantas Medicinales/screenshots/portfolio-list-desktop.png', this)"
-                alt="Plantas List"
-              />
-              <img
-                src="fotos/Plantas Medicinales/screenshots/portfolio-detail-calendula-desktop.png"
-                class="thumb-img"
-                style="width: 36px; height: 24px; border-radius: 4px; box-shadow: 0 2px 4px rgba(0,0,0,0.5); opacity: 0.85;"
-                onclick="setProjectImage('plantas', 'fotos/Plantas Medicinales/screenshots/portfolio-detail-calendula-desktop.png', this)"
-                alt="Plantas Detail"
-              />
-            </div>
-          </div>
-          <div class="work-card-body">
-            <h3 class="work-card-title">Plantas Medicinales</h3>
-            <p class="work-card-meta">
-              <span data-lang="en">Static Reference Catalog &amp; Offline PWA</span>
-              <span data-lang="es">Catálogo Estático de Consulta y PWA Offline</span>
-            </p>
-            <p class="work-card-desc">
-              <span data-lang="en">
-                Static web catalog on phytotherapy built with Next.js and structured Markdown files. Organizes therapeutic actions, active principles, evidence levels, and safety precautions with offline PWA support.
-              </span>
-              <span data-lang="es">
-                Catálogo web estático sobre fitoterapia construido con Next.js y archivos Markdown estructurados. Organiza acciones terapéuticas, principios activos, niveles de evidencia y precauciones con soporte PWA offline.
-              </span>
-            </p>
-            <div style="display: flex; flex-wrap: wrap; gap: 4px; margin-top: 12px; margin-bottom: 12px;">
-              <span class="tag-text" style="background: #eaf1f7; color: #2a6496; border-radius: 4px; padding: 2px 8px; font-size: 70%;">Next.js</span>
-              <span class="tag-text" style="background: #eaf1f7; color: #2a6496; border-radius: 4px; padding: 2px 8px; font-size: 70%;">Tailwind CSS</span>
-              <span class="tag-text" style="background: #eaf1f7; color: #2a6496; border-radius: 4px; padding: 2px 8px; font-size: 70%;">Markdown SSG</span>
-              <span class="tag-text" style="background: #eaf1f7; color: #2a6496; border-radius: 4px; padding: 2px 8px; font-size: 70%;">PWA</span>
-            </div>
-            <div style="display: flex; gap: 8px; flex-wrap: wrap; margin-top: 10px; align-items: center;">
-              <button
-                type="button"
-                data-interact
-                class="btn-interact"
-                style="margin-top: 0;"
-                aria-label="Open interactive preview of Plantas Medicinales"
-              >
-                <span data-lang="en">Live preview</span>
-                <span data-lang="es">Vista interactiva</span>
-              </button>
-              <a
-                href="https://ifernandez89.github.io/PlantasMedicinales/"
-                class="work-card-link"
-                style="margin-top: 0;"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                <span data-lang="en">Open site ↗</span>
-                <span data-lang="es">Ver sitio ↗</span>
-              </a>
-            </div>
-          </div>
-        </div>
-
-        <!-- Oxlahun Cauac -->
-        <div class="work-card" data-project="oxlahun">
-          <div class="work-card-media" style="height: 200px;">
-            <video
-              onloadstart="this.muted = true"
-              autoplay
-              loop
-              playsinline
-              muted
-              src="videos/OC.mp4"
-            ></video>
-          </div>
-          <div class="work-card-body">
-            <h3 class="work-card-title">Oxlahun Cauac</h3>
-            <p class="work-card-meta">
-              <span data-lang="en">Interactive Symbolic Calendar Web Experience</span>
-              <span data-lang="es">Experiencia Web Interactiva de Calendarios Simbólicos</span>
-            </p>
-            <p class="work-card-desc">
-              <span data-lang="en">
-                Interactive web portal focused on traditional Mesoamerican symbolic calendars (Tzolk'in and Haab), designed with custom visual identity, CSS micro-animations, and responsive layout.
-              </span>
-              <span data-lang="es">
-                Portal web interactivo enfocado en calendarios simbólicos tradicionales (Tzolk'in y Haab), diseñado con identidad visual propia, micro-animaciones CSS y diseño adaptable.
-              </span>
-            </p>
-            <div style="display: flex; gap: 8px; flex-wrap: wrap; margin-top: 10px; align-items: center;">
-              <button
-                type="button"
-                data-interact
-                class="btn-interact"
-                style="margin-top: 0;"
-                aria-label="Open interactive preview of Oxlahun Cauac"
-              >
-                <span data-lang="en">Live preview</span>
-                <span data-lang="es">Vista interactiva</span>
-              </button>
-              <a
-                href="https://ifernandez89.github.io/BlueCosmicStorm/"
-                class="work-card-link"
-                style="margin-top: 0;"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                <span data-lang="en">Open site ↗</span>
-                <span data-lang="es">Ver sitio ↗</span>
-              </a>
-            </div>
-          </div>
-        </div>
-
-        <!-- Pillow -->
-        <div class="work-card" data-project="pillow">
-          <div class="work-card-media" style="height: 200px;">
-            <video
-              onloadstart="this.muted = true"
-              autoplay
-              loop
-              playsinline
-              muted
-              src="videos/pillow.mp4"
-            ></video>
-          </div>
-          <div class="work-card-body">
-            <h3 class="work-card-title">Pillow</h3>
-            <p class="work-card-meta">
-              <span data-lang="en">E-Commerce UI/UX &amp; Vanilla JS Prototype</span>
-              <span data-lang="es">Prototipo E-Commerce UI/UX en Vanilla JS</span>
-            </p>
-            <p class="work-card-desc">
-              <span data-lang="en">
-                Zero-dependency e-commerce front-end study structured with layered state/UI separation, CSS design tokens, dynamic cart feedback, and interactive micro-transitions.
-              </span>
-              <span data-lang="es">
-                Estudio de front-end e-commerce sin dependencias externas estructurado con separación de estado e interfaz, tokens de diseño en CSS, carrito dinámico y micro-transiciones.
-              </span>
-            </p>
-            <div style="display: flex; gap: 8px; flex-wrap: wrap; margin-top: 10px; align-items: center;">
-              <button
-                type="button"
-                data-interact
-                class="btn-interact"
-                style="margin-top: 0;"
-                aria-label="Open interactive preview of Pillow"
-              >
-                <span data-lang="en">Live preview</span>
-                <span data-lang="es">Vista interactiva</span>
-              </button>
-              <a
-                href="https://ifernandez89.github.io/pillow/"
-                class="work-card-link"
-                style="margin-top: 0;"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                <span data-lang="en">Open site ↗</span>
-                <span data-lang="es">Ver sitio ↗</span>
-              </a>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ============================================================================================ -->
-    <!-- SECTION 06 — PROFILE, EDUCATION & TECHNOLOGIES BY DOMAIN -->
-    <!-- ============================================================================================ -->
-    <div
-      class="w3-row w3-padding-64 position w3-card-2"
-      id="designer"
-      style="
-        background-size: cover;
-        background-image: url(fotos/mmirrored2.png);
-        opacity: 1;
-      "
-    >
-      <div class="w3-col m5">
-        <section>
-          <div>
-            <img
-              src="fotos/ig.jpg"
-              class="w3-white with w3-opacity center w3-image"
-              alt="Ignacio Gabriel Fernández"
-            />
-          </div>
-        </section>
-      </div>
-      <br />
-      <div class="w3-col m7" style="padding: 0 24px;">
-        <h2
-          class="w3-wide w3-text-white"
-          style="font-family: 'Inter', sans-serif; font-weight: 600"
-        >
-          Ignacio Gabriel Fernández
-        </h2>
-        <p class="body-text w3-text-light-grey" style="margin-bottom: 18px;">
-          <i data-lang="en">Software Development · AI Systems · Experimental Research</i>
-          <i data-lang="es">Desarrollo de Software · Sistemas de IA · Investigación Experimental</i>
+        <article id="wasm-runtime">
+          <h3><a href="https://ifernandez89.github.io/DevilutionX/?force_desktop=1">NIGHTMARE ↗</a> · <a href="https://ifernandez89.github.io/DevilutionX/gens/index.html">Retro Hub ↗</a></h3>
+                  <p class="project-copy">
+          <span data-lang="en">I adapted the open-source DevilutionX engine for the browser with WebAssembly. In Retro Hub I worked on keyboard input and keeping saved games in IndexedDB.</span>
+          <span data-lang="es">Adapté el motor de código abierto DevilutionX al navegador con WebAssembly. En Retro Hub trabajé en los controles de teclado y el guardado de partidas en IndexedDB.</span>
         </p>
-
-        <!-- Education Badges -->
-        <p class="body-text" style="margin-bottom: 10px;">
-          <span
-            class="w3-padding w3-black w3-opacity-min"
-            style="font-size: 95%; font-family: 'Inter', sans-serif; font-weight: 500; display: inline-block; border-radius: 6px;"
-          >
-            <span data-lang="en">University Technician in Programming (UTN Paraná — Entre Ríos)</span>
-            <span data-lang="es">Técnico Universitario en Programación (UTN Paraná — Entre Ríos)</span>
-          </span>
-        </p>
-        <p class="body-text" style="margin-bottom: 10px;">
-          <span
-            class="w3-padding w3-black w3-opacity-min"
-            style="font-size: 95%; font-family: 'Inter', sans-serif; font-weight: 500; display: inline-block; border-radius: 6px;"
-          >
-            <span data-lang="en">Web Developer (Argentina Programa 4.0) · UX/UI Design (UADER)</span>
-            <span data-lang="es">Desarrollador Web (Argentina Programa 4.0) · Diseño UX/UI (UADER)</span>
-          </span>
-        </p>
-
-        <hr style="border-color: rgba(255,255,255,0.2); margin: 20px 0;" />
-
-        <!-- Technologies Grouped by Domain -->
-        <div style="margin-bottom: 14px">
-          <p class="body-text w3-text-light-grey" style="font-size: 0.9rem; font-weight: 600; margin-bottom: 8px;">
-            <span data-lang="en">Backend, Data &amp; Local AI</span>
-            <span data-lang="es">Backend, Datos e IA Local</span>
-          </p>
-          <div style="display: flex; flex-wrap: wrap; gap: 6px">
-            <span class="w3-tag w3-dark-grey tag-text" style="border-radius: 4px; padding: 4px 10px">TypeScript</span>
-            <span class="w3-tag w3-dark-grey tag-text" style="border-radius: 4px; padding: 4px 10px">Node.js</span>
-            <span class="w3-tag w3-dark-grey tag-text" style="border-radius: 4px; padding: 4px 10px">NestJS</span>
-            <span class="w3-tag w3-dark-grey tag-text" style="border-radius: 4px; padding: 4px 10px">PostgreSQL / pgvector</span>
-            <span class="w3-tag w3-dark-grey tag-text" style="border-radius: 4px; padding: 4px 10px">Prisma</span>
-            <span class="w3-tag w3-dark-grey tag-text" style="border-radius: 4px; padding: 4px 10px">Python</span>
-            <span class="w3-tag w3-dark-grey tag-text" style="border-radius: 4px; padding: 4px 10px">Local LLMs &amp; RAG</span>
-          </div>
+          <a href="https://github.com/ifernandez89/DevilutionX"><span data-lang="en">Source and upstream credits</span>
+          <span data-lang="es">Código y créditos del proyecto original</span> ↗</a>
+        </article>
+        <div id="ecosystem">
+              <details class="tech-accordion">
+        <summary><span data-lang="en">More prototypes and tools</span>
+          <span data-lang="es">Más prototipos y herramientas</span></summary>
+        <div class="tech-accordion-body">
+          <p><a href="https://github.com/ifernandez89/productos_crud_bkd/tree/main/scientific-lab">Scientific Lab</a> · <a href="https://github.com/ifernandez89/JarbeesMotion">Motion</a><br><span data-lang="en">Android sensor readings and a phone that doubles as a Windows trackpad.</span>
+          <span data-lang="es">Lectura de sensores de Android y uso del celular como panel táctil para Windows.</span></p>
+          <p><a href="https://ifernandez89.github.io/Jarbees_the_game/">JarBees: The Game</a> · <a href="https://github.com/ifernandez89/Jarbees_the_game">Object Lab</a><br><span data-lang="en">A lighter mobile flight scene and experiments with parametric 3D objects.</span>
+          <span data-lang="es">Una escena de vuelo más liviana para celulares y pruebas con objetos 3D paramétricos.</span></p>
+          <p><a href="https://ifernandez89.github.io/PlantasMedicinales/">Plantas Medicinales</a><br><span data-lang="en">A searchable herbarium with offline access and exportable tables.</span>
+          <span data-lang="es">Herbario con búsqueda, consulta sin conexión y tablas para exportar.</span></p>
+          <p><a href="https://github.com/ifernandez89/Radar-Dev">Radar-Dev</a> · <a href="https://github.com/ifernandez89/Contactos-Eventos">Contactos-Eventos</a><br><span data-lang="en">Regional directories organized by location and activity.</span>
+          <span data-lang="es">Directorios regionales organizados por localidad y actividad.</span></p>
+          <p><a href="https://ifernandez89.github.io/pillow/">Pillow</a> · <a href="https://ifernandez89.github.io/BlueCosmicStorm/">Oxlahun Cauac</a> · <a href="https://github.com/ifernandez89/mate">Mate</a><br><span data-lang="en">Web interfaces for a store, a calendar and a guide to mate.</span>
+          <span data-lang="es">Interfaces web para una tienda, un calendario y una guía sobre el mate.</span></p>
+          <p><a href="https://github.com/ifernandez89/cs16-config">Counter-Strike 1.6</a><br><span data-lang="en">Personal scripts and configuration for AMX Mod X.</span>
+          <span data-lang="es">Scripts y configuración personal para AMX Mod X.</span></p>
         </div>
-
-        <div style="margin-bottom: 14px">
-          <p class="body-text w3-text-light-grey" style="font-size: 0.9rem; font-weight: 600; margin-bottom: 8px;">
-            <span data-lang="en">3D, Graphics &amp; Browser Systems</span>
-            <span data-lang="es">3D, Gráficos y Sistemas en Navegador</span>
-          </p>
-          <div style="display: flex; flex-wrap: wrap; gap: 6px">
-            <span class="w3-tag w3-dark-grey tag-text" style="border-radius: 4px; padding: 4px 10px">Three.js / R3F</span>
-            <span class="w3-tag w3-dark-grey tag-text" style="border-radius: 4px; padding: 4px 10px">WebGL / GLSL</span>
-            <span class="w3-tag w3-dark-grey tag-text" style="border-radius: 4px; padding: 4px 10px">C++ / Emscripten / WASM</span>
-            <span class="w3-tag w3-dark-grey tag-text" style="border-radius: 4px; padding: 4px 10px">SDL2</span>
-            <span class="w3-tag w3-dark-grey tag-text" style="border-radius: 4px; padding: 4px 10px">Web Audio API</span>
-            <span class="w3-tag w3-dark-grey tag-text" style="border-radius: 4px; padding: 4px 10px">IndexedDB</span>
-          </div>
+      </details>
         </div>
-
-        <div style="margin-bottom: 14px">
-          <p class="body-text w3-text-light-grey" style="font-size: 0.9rem; font-weight: 600; margin-bottom: 8px;">
-            <span data-lang="en">Frontend, Desktop Bridges &amp; Instrumentation</span>
-            <span data-lang="es">Frontend, Puentes de Escritorio e Instrumentación</span>
-          </p>
-          <div style="display: flex; flex-wrap: wrap; gap: 6px">
-            <span class="w3-tag w3-dark-grey tag-text" style="border-radius: 4px; padding: 4px 10px">React / Next.js</span>
-            <span class="w3-tag w3-dark-grey tag-text" style="border-radius: 4px; padding: 4px 10px">C# / .NET</span>
-            <span class="w3-tag w3-dark-grey tag-text" style="border-radius: 4px; padding: 4px 10px">Java</span>
-            <span class="w3-tag w3-dark-grey tag-text" style="border-radius: 4px; padding: 4px 10px">PostGIS / QGIS</span>
-            <span class="w3-tag w3-dark-grey tag-text" style="border-radius: 4px; padding: 4px 10px">ADB / Phyphox Telemetry</span>
-            <span class="w3-tag w3-dark-grey tag-text" style="border-radius: 4px; padding: 4px 10px">WebSockets</span>
-          </div>
-        </div>
-      </div>
-    </div>
-
-    <!-- AI-Assisted Development Methodology -->
-    <section class="ai-section" id="ai-workflow">
-      <div class="ai-bg-grid" aria-hidden="true"></div>
-      <div class="ai-row">
-        <div class="ai-col-text">
-          <span class="ai-badge">⚙️ AI-ASSISTED ENGINEERING</span>
-          <h2 class="ai-title">
-            <span data-lang="en">AI-assisted development,<br /><span class="ai-title-accent">guided by technical judgment</span></span>
-            <span data-lang="es">Desarrollo asistido por IA,<br /><span class="ai-title-accent">con criterio técnico propio</span></span>
-          </h2>
-          <p class="ai-lede">
-            <span data-lang="en">
-              I integrate multi-model AI workflows to accelerate prototyping, refactoring, and research across complex stacks—while keeping architectural design, verification, and engineering decisions under direct human control.
-            </span>
-            <span data-lang="es">
-              Integro flujos de trabajo asistidos por IA para acelerar el prototipado, la refactorización y la investigación técnica, manteniendo las decisiones de arquitectura, verificación y diseño bajo control humano directo.
-            </span>
-          </p>
-        </div>
-        <div class="ai-col-cards">
-          <div class="ai-card-row">
-            <article class="ai-card-mini">
-              <span aria-hidden="true">🧠</span>
-              <div>
-                <h3>
-                  <span data-lang="en">Local &amp; Cloud Models</span>
-                  <span data-lang="es">Modelos Locales y Cloud</span>
-                </h3>
-                <p>
-                  <span data-lang="en">Task-specific model selection.</span>
-                  <span data-lang="es">Selección según el problema técnico.</span>
-                </p>
-              </div>
-            </article>
-            <article class="ai-card-mini">
-              <span aria-hidden="true">🎯</span>
-              <div>
-                <h3>
-                  <span data-lang="en">Modular Architecture</span>
-                  <span data-lang="es">Arquitectura Modular</span>
-                </h3>
-                <p>
-                  <span data-lang="en">Structured, maintainable boundaries.</span>
-                  <span data-lang="es">Límites de código claros y mantenibles.</span>
-                </p>
-              </div>
-            </article>
-          </div>
-          <div class="ai-card-row">
-            <article class="ai-card-mini">
-              <span aria-hidden="true">✅</span>
-              <div>
-                <h3>
-                  <span data-lang="en">Human Verification</span>
-                  <span data-lang="es">Verificación Humana</span>
-                </h3>
-                <p>
-                  <span data-lang="en">Code review and functional testing.</span>
-                  <span data-lang="es">Revisión manual y pruebas funcionales.</span>
-                </p>
-              </div>
-            </article>
-            <article class="ai-card-mini">
-              <span aria-hidden="true">🏛️</span>
-              <div>
-                <h3>
-                  <span data-lang="en">Engineering Ownership</span>
-                  <span data-lang="es">Control de Diseño</span>
-                </h3>
-                <p>
-                  <span data-lang="en">AI accelerates; engineering decides.</span>
-                  <span data-lang="es">La IA acelera; el criterio técnico decide.</span>
-                </p>
-              </div>
-            </article>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Figma Section (Fixed IDs matching images/titles) -->
-    <section class="figma-section" id="figma">
-      <h2 class="figma-section-title">
-        <span data-lang="en">UI/UX Design Explorations</span>
-        <span data-lang="es">Exploraciones de Diseño UI/UX</span>
-      </h2>
-      <p class="figma-section-subtitle">
-        <span data-lang="en">Interface prototypes crafted in Figma</span>
-        <span data-lang="es">Prototipos de interfaz diseñados en Figma</span>
-      </p>
+        <details class="tech-accordion" id="about">
+          <summary><span data-lang="en">Interface sketches and 3D viewer</span>
+          <span data-lang="es">Diseños de interfaz y visor 3D</span></summary>
+          <div id="figma">
       <div class="figma-grid">
         <div class="figma-card" id="ifernandez">
           <div class="figma-card-img item">
@@ -2050,110 +615,11 @@
           <h3 class="figma-card-title">Pillow</h3>
         </div>
       </div>
-    </section>
-
-    <!-- 3D Visual Lab Section -->
-    <div
-      class="w3-row w3-padding-64 w3-center w3-card-2"
-      id="about"
-      style="
-        background: linear-gradient(
-          135deg,
-          #080810 0%,
-          #0d1020 50%,
-          #080810 100%
-        );
-        position: relative;
-        overflow: hidden;
-      "
-    >
-      <canvas
-        id="particle-bg"
-        style="
-          position: absolute;
-          top: 0;
-          left: 0;
-          width: 100%;
-          height: 100%;
-          pointer-events: none;
-          opacity: 0.35;
-        "
-      ></canvas>
-      <div
-        class="w3-col m6"
-        style="position: relative; z-index: 1; padding: 20px 32px"
-      >
-        <span
-          class="w3-tag tag-text"
-          style="
-            background: #0d2137;
-            color: #7eb8d4;
-            border-radius: 20px;
-            letter-spacing: 2px;
-            padding: 4px 14px;
-            margin-bottom: 20px;
-            display: inline-block;
-          "
-        >
-          <span data-lang="en">⚗️ 3D VISUAL LAB</span>
-          <span data-lang="es">⚗️ LABORATORIO VISUAL 3D</span>
-        </span>
-        <br /><br />
-        <h2
-          class="w3-text-white"
-          style="
-            font-family: 'Inter', sans-serif;
-            font-weight: 600;
-            letter-spacing: 2px;
-            font-size: 145%;
-            margin-bottom: 12px;
-          "
-        >
-          Visual Lab
-        </h2>
-        <p
-          class="body-text"
-          style="
-            color: #7eb8d4;
-            font-size: 95%;
-            margin-bottom: 20px;
-            font-style: italic;
-          "
-        >
-          <span data-lang="en">An experimental sandbox exploring 3D modeling, non-Euclidean geometry, and real-time WebGL rendering.</span>
-          <span data-lang="es">Un espacio experimental donde exploro modelado 3D, geometría no euclidiana y renderizado WebGL en tiempo real.</span>
-        </p>
-        <div style="text-align: left; margin-bottom: 24px">
-          <p class="body-text w3-text-light-grey" style="font-size: 88%; margin-bottom: 8px">
-            <span data-lang="en">⬡ <strong>3D Modeling</strong> — GLB/GLTF assets rendered in real time on the web</span>
-            <span data-lang="es">⬡ <strong>Modelado 3D</strong> — Activos GLB/GLTF renderizados en tiempo real en la web</span>
-          </p>
-          <p class="body-text w3-text-light-grey" style="font-size: 88%; margin-bottom: 8px">
-            <span data-lang="en">⬡ <strong>Impossible geometry</strong> — optical illusions &amp; non-Euclidean structures</span>
-            <span data-lang="es">⬡ <strong>Geometría imposible</strong> — ilusiones ópticas y estructuras no euclidianas</span>
-          </p>
-          <p class="body-text w3-text-light-grey" style="font-size: 88%; margin-bottom: 8px">
-            <span data-lang="en">⬡ <strong>Interactive viewer</strong> — orbit, zoom, pan via WebGL pipeline</span>
-            <span data-lang="es">⬡ <strong>Visor interactivo</strong> — órbita, zoom y paneo sobre pipeline WebGL</span>
-          </p>
-        </div>
-      </div>
-      <div
-        class="w3-col m6"
-        style="position: relative; z-index: 1; padding: 20px"
-      >
-        <p
-          class="tag-text"
-          style="color: #7eb8d4; letter-spacing: 2px; margin-bottom: 12px"
-        >
-          UFO — 3D MODEL · INTERACTIVE VIEWER
-        </p>
+    </div>
         <model-viewer
           src="modelos3d/ufo.glb"
           alt="UFO 3D model — impossible geometry sculpture"
-          auto-rotate
-          auto-rotate-delay="0"
-          rotation-per-second="30deg"
+          loading="lazy"
           camera-controls
           shadow-intensity="1.2"
           shadow-softness="0.8"
@@ -2185,9 +651,62 @@
           <span data-lang="en">drag to orbit · scroll to zoom · pinch on mobile</span>
           <span data-lang="es">arrastrar para rotar · scroll para zoom · pellizcar en móvil</span>
         </p>
+        </details>
       </div>
     </div>
-
+    <div
+      class="w3-row w3-padding-64 position w3-card-2"
+      id="designer"
+      style="
+        background-size: cover;
+        background-image: url(fotos/mmirrored2.png);
+        opacity: 1;
+      "
+    >
+      <div class="w3-col m5">
+        <section>
+          <div>
+            <img
+              src="fotos/ig.jpg"
+              class="w3-white center w3-image"
+              alt="Ignacio Gabriel Fernández"
+            />
+          </div>
+        </section>
+      </div>
+      <div class="w3-col m7" style="padding: 0 24px;">
+        <h2
+          class="w3-text-white"
+          style="font-family: 'Inter', sans-serif; font-weight: 600"
+        >
+          Ignacio Gabriel Fernández
+        </h2>
+        <div id="ai-workflow">
+        <p class="project-copy">
+          <span data-lang="en">I use AI assistants extensively to explore solutions, write code and prepare tests. I define the scope, review proposed changes and check the results before deciding what to keep.</span>
+          <span data-lang="es">Uso asistentes de IA en buena parte del desarrollo, desde la exploración de soluciones hasta la escritura de código y pruebas. Defino el alcance, reviso los cambios propuestos y compruebo los resultados antes de decidir qué incorporar.</span>
+        </p>
+        </div>
+        <p class="body-text" style="margin-bottom: 10px;">
+          <span
+            class="w3-padding w3-black w3-opacity-min"
+            style="font-size: 95%; font-family: 'Inter', sans-serif; font-weight: 500; display: inline-block; border-radius: 6px;"
+          >
+            <span data-lang="en">University Technician in Programming (UTN Paraná — Entre Ríos)</span>
+            <span data-lang="es">Técnico Universitario en Programación (UTN Paraná — Entre Ríos)</span>
+          </span>
+        </p>
+        <p class="body-text" style="margin-bottom: 10px;">
+          <span
+            class="w3-padding w3-black w3-opacity-min"
+            style="font-size: 95%; font-family: 'Inter', sans-serif; font-weight: 500; display: inline-block; border-radius: 6px;"
+          >
+            <span data-lang="en">Web Developer (Argentina Programa 4.0) · UX/UI Design (UADER)</span>
+            <span data-lang="es">Desarrollador Web (Argentina Programa 4.0) · Diseño UX/UI (UADER)</span>
+          </span>
+        </p>
+      </div>
+    </div>
     <!-- Contact Section -->
     <section class="contact-section" id="contact">
       <div class="contact-inner">
@@ -2294,6 +813,7 @@
               aria-label="WhatsApp"
               ><i class="fa fa-whatsapp"></i> WhatsApp</a
             >
+            <a href="https://cafecito.app/ifernandez89" target="_blank" rel="noopener noreferrer">Cafecito ↗</a>
           </div>
           <button
             id="pwa-install-btn"
@@ -2309,6 +829,7 @@
     </section>
 
     <!-- Footer -->
+    </main>
     <footer class="site-footer-new">
       <div class="footer-inner">
         <p class="footer-copy">

@@ -1,62 +1,38 @@
-# Ignacio Gabriel Fernández — Software Development · AI Systems · Experimental Research
+# Ignacio Gabriel Fernández
 
-Portfolio & technical overview: **[https://ifernandez89.github.io/](https://ifernandez89.github.io/)**
+[Portfolio en español e inglés](https://ifernandez89.github.io/) · Paraná, Entre Ríos, Argentina
 
-Software developer focused on local AI architectures, interactive 3D/WebGL environments, WebAssembly systems integration, and experimental hardware-software instrumentation.
+Soy técnico universitario en Programación por la UTN Paraná. Desarrollo aplicaciones web y trabajo con información geográfica. En mis proyectos personales uso asistentes de IA para explorar alternativas, escribir código y preparar pruebas. Mi trabajo incluye definir el alcance, integrar componentes, revisar los cambios y probarlos.
 
----
+## Proyectos destacados de 2026
 
-## 01 · Core Projects
+### JarBees
 
-- **JarBees — Local AI & Cognitive Architecture**
-  - Modular local-first AI architecture integrating local language models, hybrid RAG retrieval (`pgvector` + relational entities), persistent episodic memory, deterministic tools, voice pipeline, and human-supervised evaluation.
-  - **Tech:** `TypeScript` · `NestJS` · `PostgreSQL / pgvector` · `Prisma` · `Python` · `Local LLMs` · `Next.js` · `Three.js`
-  - **Repositories:** [Backend (`productos_crud_bkd`)](https://github.com/ifernandez89/productos_crud_bkd) · [Frontend (`productos_crud_frd`)](https://github.com/ifernandez89/productos_crud_frd) · [Web UI Demo](https://ifernandez89.github.io/productos_crud_frd/)
+De un catálogo de productos surgió un asistente que ejecuta modelos de lenguaje en un equipo local. El backend combina NestJS, PostgreSQL y pgvector para consultar documentos y conservar contexto entre conversaciones.
 
-- **ArcheoScope — 3D Archaeoastronomy & Sky Observatory**
-  - Interactive 3D archaeoastronomy platform and real-time astronomical observatory combining a PC 3D exploration environment across ancient sites with a mobile sky observatory and procedural Web Audio synthesis.
-  - **Tech:** `Next.js` · `React` · `Three.js / R3F` · `astronomy-engine (VSOP87)` · `GLSL Shaders` · `Web Audio API`
-  - **Links:** [Live Application](https://ifernandez89.github.io/ArcheoScope/) · [Repository](https://github.com/ifernandez89/ArcheoScope)
+Durante 2026 probé cómo se seleccionan las fuentes y cuándo conviene omitir la búsqueda. También incorporé un [prototipo de revisión de código](https://github.com/ifernandez89/productos_crud_bkd/commit/a513d1faa19ba40d30e4a5fd379c135feb4100b2) que prepara cambios en una copia de trabajo aislada. La interfaz permite revisar las diferencias, la vista previa y las pruebas antes de aceptar o descartar una propuesta.
 
-- **NIGHTMARE — DevilutionX WebAssembly Port**
-  - Adaptation and WebAssembly compilation of the open-source `DevilutionX` C++/SDL2 engine for native browser execution with WebGL acceleration, client-side asset loading, and persistent `IndexedDB` save storage.
-  - **Tech:** `C++` · `Emscripten` · `WebAssembly` · `SDL2` · `WebGL` · `IndexedDB`
-  - **Links:** [Live Browser Build](https://ifernandez89.github.io/DevilutionX/?force_desktop=1) · [Repository](https://github.com/ifernandez89/DevilutionX)
+[Backend](https://github.com/ifernandez89/productos_crud_bkd) · [Frontend](https://github.com/ifernandez89/productos_crud_frd) · [Interfaz web](https://ifernandez89.github.io/productos_crud_frd/) (el asistente requiere el backend local)
 
----
+### ArcheoScope
 
-## 02 · Research & Experiments
+La versión de escritorio permite recorrer sitios arqueológicos en 3D. El observatorio móvil permite identificar estrellas y planetas. Trabajé con Three.js, WebGL y Web Audio en las escenas y el sonido, y preparé una versión web para itch.io. [Paola Quagliano](https://www.behance.net/gallery/191229561/Portfolio-artistico) colaboró en el arte del juego y del video.
 
-- **JarBees Scientific Lab** — Experimental physical-computing instrumentation using an Android device as a sensor node for real-time 3-axis geomagnetic and inertial telemetry (`Node.js`, `Python`, `ADB / Phyphox`, `WebSockets`, `Three.js`). [Source](https://github.com/ifernandez89/productos_crud_bkd/tree/main/scientific-lab)
-- **Retro Hub** — Multi-system WebAssembly browser emulation environment featuring custom bidirectional `IndexedDB` SRAM persistence, clean CPU state initialization, and real-time educational keyboard matrix debugging (`PC Vivaz`). [Live Hub](https://ifernandez89.github.io/DevilutionX/gens/index.html) · [Source](https://github.com/ifernandez89/DevilutionX/tree/master/Packaging/emscripten)
+[Aplicación](https://ifernandez89.github.io/ArcheoScope/) · [Código](https://github.com/ifernandez89/ArcheoScope) · [Tráiler](https://www.youtube.com/watch?v=t3qUjLpuhYc)
 
----
+## Experiencia en la Municipalidad de Paraná
 
-## 03 · Technical Explorations
+- **SIGAP**. Desarrollé un sistema para gestionar registros georreferenciados de alumbrado público con Java, PostgreSQL, PostGIS y QGIS.
+- **TDI y GEDO**. Colaboré en la digitalización de trámites y el uso de herramientas de generación de documentos electrónicos oficiales.
 
-- **JarBees Object Lab** — Parametric JSON-to-3D object generation, center-of-gravity stability and ergonomic validation, procedural Web Audio synthesis, and headless Python/Blender asset conversion pipelines. [Live Sandbox](https://ifernandez89.github.io/Jarbees_the_game/) · [Repository](https://github.com/ifernandez89/Jarbees_the_game)
-- **JarBeesMotion** — Cross-environment remote input prototype connecting a mobile PWA trackpad/keyboard with desktop cursor and keyboard control via a native C# / .NET Windows bridge. [PWA Interface](https://ifernandez89.github.io/JarbeesMotion/) · [Repository](https://github.com/ifernandez89/JarbeesMotion)
+## Otros trabajos
 
----
+- [ArcheoScope Origins](https://github.com/ifernandez89/archeoscopeOrigins) recupera el backend de análisis satelital como proyecto independiente. En el [ensayo de Tenerife](https://github.com/ifernandez89/archeoscopeOrigins/tree/main/benchmarks/tf-002), ninguna de las 61 áreas preseleccionadas justificó adquirir más datos.
+- [WorldRadio](https://github.com/ifernandez89/WorldRadio) combina reproducción de radio y archivos locales con visualizaciones WebGL. En [AetherWalls](https://github.com/ifernandez89/AetherWalls) adapté esas escenas a fondos animados para Android con Kotlin y OpenGL ES.
+- [NIGHTMARE y Retro Hub](https://github.com/ifernandez89/DevilutionX) reúnen la adaptación al navegador del motor abierto DevilutionX y pruebas de controles y persistencia de partidas en IndexedDB.
 
-## 04 · Professional Experience (Public Sector)
+El [resto de la selección](https://ifernandez89.github.io/#explorations) incluye prototipos de interfaces, sensores móviles, objetos 3D y herramientas web.
 
-- **SIGAP — Public Lighting Management** (*Municipalidad de Paraná*) — Historical development of a software solution for technical information and georeferenced public lighting management (`Java`, `PostgreSQL / PostGIS`, `QGIS`).
-- **Innovation & Digital Transformation — TDI / GEDO** (*Municipalidad de Paraná*) — Technical collaboration in Public Innovation and Digital Transformation initiatives supporting administrative process modernization and electronic official documents (`GEDO`).
+## Contacto
 
----
-
-## 05 · Selected Personal Work & Web Prototypes
-
-- **[Counter-Strike 1.6 — Custom Scripting & Setup](https://github.com/ifernandez89/cs16-config)** — Custom wave-survival plugin in Pawn (`AMX Mod X`), 3D over-the-shoulder camera adaptation, tactical menus, and PowerShell installer.
-- **[Plantas Medicinales](https://github.com/ifernandez89/PlantasMedicinales)** ([Live PWA](https://ifernandez89.github.io/PlantasMedicinales/)) — Static Markdown phytotherapy catalog built with `Next.js` and `Tailwind CSS`.
-- **[Oxlahun Cauac](https://github.com/ifernandez89/BlueCosmicStorm)** ([Live Site](https://ifernandez89.github.io/BlueCosmicStorm/)) & **[Pillow](https://github.com/ifernandez89/pillow)** ([Live Site](https://ifernandez89.github.io/pillow/)) — Standalone web and UI/UX prototypes.
-
----
-
-## Contact
-
-- **Portfolio:** [https://ifernandez89.github.io/](https://ifernandez89.github.io/)
-- **GitHub:** [https://github.com/ifernandez89](https://github.com/ifernandez89)
-- **LinkedIn:** [Ignacio Gabriel Fernández](https://www.linkedin.com/in/ignacio-fernández-b88631184)
-- **Email:** [nacho.xiphos@gmail.com](mailto:nacho.xiphos@gmail.com)
+[GitHub](https://github.com/ifernandez89) · [LinkedIn](https://www.linkedin.com/in/ignacio-fernández-b88631184) · [Correo](mailto:nacho.xiphos@gmail.com) · [Cafecito](https://cafecito.app/ifernandez89)

@@ -1,5 +1,13 @@
 # Changelog
 
+## [2026-12-16] — Portfolio 2026
+
+- Simplifiqué la portada y el menú en español e inglés. JarBees y ArcheoScope conservan sus galerías y la experiencia en la Municipalidad de Paraná aparece a continuación.
+- Actualicé JarBees con pruebas de recuperación de documentos y el prototipo de revisión de cambios. El perfil explica el uso de asistentes de IA en el desarrollo.
+- Incorporé el ensayo de Tenerife de ArcheoScope Origins, WorldRadio y AetherWalls. Resumí el trabajo sobre DevilutionX y Retro Hub, con enlace al código de origen.
+- Agrupé los prototipos, las muestras de Figma y el visor 3D en desplegables. El tráiler y sus créditos están en la ficha de ArcheoScope. Cafecito queda en contacto.
+- Ajusté la navegación móvil, las galerías para teclado, los metadatos y la caché de la PWA (v6). La limpieza de caché se limita a versiones del portfolio.
+
 ## [2026-11-10] — Editorial Restructuring, Bilingual Selector (EN/ES) & Operational Privacy Audit
 
 ### Estructura Editorial en 3 Niveles de Lectura
