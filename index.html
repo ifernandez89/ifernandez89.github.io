@@ -1,587 +1,55 @@
 <!doctype html>
-<html lang="en" data-lang="en">
-  <head>
-    <meta charset="utf-8" />
-    <meta
-      name="viewport"
-      content="width=device-width, initial-scale=1, viewport-fit=cover"
-    />
-    <title>Ignacio Gabriel Fernández — Software Developer</title>
-    <meta
-      name="description"
-      content="Software projects by Ignacio Gabriel Fernández in Paraná, Argentina. Local AI with JarBees, interactive 3D with ArcheoScope and municipal information systems."
-    />
-    <meta name="robots" content="index, follow" />
-    <meta name="author" content="Ignacio Gabriel Fernández" />
-    <meta name="theme-color" content="#0d1b2a" />
-
-    <script>
-      (function () {
-        try {
-          var saved = localStorage.getItem("portfolio_lang");
-          var lang = saved === "es" ? "es" : "en";
-          document.documentElement.setAttribute("data-lang", lang);
-          document.documentElement.setAttribute("lang", lang);
-        } catch (e) {}
-      })();
-    </script>
-
-    <!-- PWA -->
-    <link rel="manifest" href="manifest.json" />
-    <meta name="mobile-web-app-capable" content="yes" />
-    <meta name="apple-mobile-web-app-capable" content="yes" />
-    <meta
-      name="apple-mobile-web-app-status-bar-style"
-      content="black-translucent"
-    />
-    <meta name="apple-mobile-web-app-title" content="IFernández" />
-    <link rel="apple-touch-icon" href="icons/apple-touch-icon.png" />
-    <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png" />
-    <link
-      rel="icon"
-      type="image/png"
-      sizes="192x192"
-      href="icons/icon-192x192.png"
-    />
-
-    <!-- Open Graph -->
-    <meta
-      property="og:title"
-      content="Ignacio Gabriel Fernández — Software Developer"
-    />
-    <meta
-      property="og:description"
-      content="Software projects by Ignacio Gabriel Fernández in Paraná, Argentina. Local AI with JarBees, interactive 3D with ArcheoScope and municipal information systems."
-    />
-    <meta property="og:image" content="https://ifernandez89.github.io/fotos/jarbees_1.jpg" />
-    <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://ifernandez89.github.io/" />
-
-    <!-- Twitter Card -->
-    <meta name="twitter:card" content="summary_large_image" />
-    <meta
-      name="twitter:title"
-      content="Ignacio Gabriel Fernández — Software Developer"
-    />
-    <meta
-      name="twitter:description"
-      content="Software projects by Ignacio Gabriel Fernández in Paraná, Argentina. Local AI with JarBees, interactive 3D with ArcheoScope and municipal information systems."
-    />
-    <meta name="twitter:image" content="https://ifernandez89.github.io/fotos/jarbees_1.jpg" />
-
-    <link rel="stylesheet" href="style.css" />
-    <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css" />
-    <link
-      rel="stylesheet"
-      href="https://www.w3schools.com/lib/w3-theme-black.css"
-    />
-    <link
-      rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css"
-    />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=IBM+Plex+Sans:ital,wght@0,300;0,400;0,500;1,400&display=swap"
-      rel="stylesheet"
-    />
-    <!-- model-viewer for 3D GLB rendering -->
-    <script
-      type="module"
-      src="https://ajax.googleapis.com/ajax/libs/model-viewer/3.5.0/model-viewer.min.js"
-    ></script>
-    <script type="application/ld+json">
-      {
-        "@context": "https://schema.org",
-        "@type": "Person",
-        "name": "Ignacio Gabriel Fernández",
-        "jobTitle": "Software Developer",
-        "url": "https://ifernandez89.github.io/",
-        "sameAs": [
-          "https://www.linkedin.com/in/ignacio-fernández-b88631184",
-          "https://github.com/ifernandez89"
-        ],
-        "knowsAbout": [
-          "Software Development",
-          "Local AI Systems",
-          "RAG & Knowledge Retrieval",
-          "Three.js & WebGL",
-          "WebAssembly & Emscripten",
-          "TypeScript",
-          "NestJS",
-          "PostgreSQL & PostGIS",
-          "Next.js",
-          "Physical Computing"
-        ]
-      }
-    </script>
-  </head>
-  <body id="myPage">
-    <nav class="w3-top portfolio-nav">
-      <div class="w3-bar" style="z-index: 1; display: flex; align-items: center; flex-wrap: wrap;">
-        <button
-          class="w3-bar-item w3-button w3-hide-medium w3-hide-large w3-right w3-hover-white"
-          type="button"
-          onclick="openNav()"
-          aria-label="Open navigation menu"
-          aria-controls="navDemo" aria-expanded="false"
-          ><i class="fa fa-bars" aria-hidden="true"></i
-        ></button>
-        <a
-          href="#home"
-          class="w3-bar-item w3-button w3-padding-large"
-          aria-label="Home"
-          ><i
-            class="fa fa-code w3-margin-right"
-            style="color: black"
-            aria-hidden="true"
-          ></i
-        ></a>
-        <a class="w3-bar-item w3-button w3-hide-small" href="#jarbees">
-          <span data-lang="en">Projects</span>
-          <span data-lang="es">Proyectos</span>
-        </a>
-        <a class="w3-bar-item w3-button w3-hide-small" href="#experience">
-          <span data-lang="en">Experience</span>
-          <span data-lang="es">Experiencia</span>
-        </a>
-        <a class="w3-bar-item w3-button w3-hide-small" href="#explorations">
-          <span data-lang="en">Other work</span>
-          <span data-lang="es">Otros trabajos</span>
-        </a>
-        <a class="w3-bar-item w3-button w3-hide-small" href="#designer">
-          <span data-lang="en">Profile</span>
-          <span data-lang="es">Perfil</span>
-        </a>
-        <a class="w3-bar-item w3-button w3-hide-small" href="#contact">
-          <span data-lang="en">Contact</span>
-          <span data-lang="es">Contacto</span>
-        </a>
-        <!-- Language Selector (EN / ES) -->
-        <div class="lang-switch-wrap" role="group" aria-label="Language selector" style="margin-left: auto;">
-          <button
-            type="button"
-            class="lang-btn active"
-            data-set-lang="en"
-            onclick="setPortfolioLang('en')"
-            aria-label="Switch to English"
-          >
-            EN
-          </button>
-          <button
-            type="button"
-            class="lang-btn"
-            data-set-lang="es"
-            onclick="setPortfolioLang('es')"
-            aria-label="Cambiar a Español"
-          >
-            ES
-          </button>
-        </div>
-      </div>
-
-      <!-- Navbar on small screens -->
-      <div
-        id="navDemo"
-        class="w3-bar-block w3-white w3-hide w3-hide-large w3-hide-medium"
-      >
-        <a class="w3-bar-item w3-button" href="#jarbees">
-          <span data-lang="en">Projects</span>
-          <span data-lang="es">Proyectos</span>
-        </a>
-        <a class="w3-bar-item w3-button" href="#experience">
-          <span data-lang="en">Experience</span>
-          <span data-lang="es">Experiencia</span>
-        </a>
-        <a class="w3-bar-item w3-button" href="#explorations">
-          <span data-lang="en">Other work</span>
-          <span data-lang="es">Otros trabajos</span>
-        </a>
-        <a class="w3-bar-item w3-button" href="#designer">
-          <span data-lang="en">Profile</span>
-          <span data-lang="es">Perfil</span>
-        </a>
-        <a class="w3-bar-item w3-button" href="#contact">
-          <span data-lang="en">Contact</span>
-          <span data-lang="es">Contacto</span>
-        </a>
-      </div>
-    </nav>
-    <header
-      class="w3-display-container w3-content"
-      style="max-width: 2000px"
-      id="home"
-    >
-      <img
-        class="w3-image"
-        src="fotos/mmirrored1.png"
-        alt=""
-      />
-      <div class="w3-display-middle w3-center">
-        <p class="hero-kicker">
-          Paraná · Entre Ríos · Argentina
-        </p>
-        <h1 class="hero-title">Ignacio Gabriel Fernández</h1>
-        <p class="hero-tagline"><strong><span data-lang="en">Software developer</span>
-          <span data-lang="es">Desarrollador de software</span></strong></p>
-        <p class="hero-sub"><span data-lang="en">I build web applications and work with geographic data. My personal projects explore local AI and interactive 3D graphics.</span>
-          <span data-lang="es">Desarrollo aplicaciones web y trabajo con datos geográficos. En mis proyectos personales exploro la IA local y los gráficos 3D interactivos.</span></p>
-        <div class="hero-links"><a href="#jarbees"><span data-lang="en">Selected projects</span>
-          <span data-lang="es">Proyectos destacados</span> ↓</a><a href="#experience"><span data-lang="en">Municipal experience</span>
-          <span data-lang="es">Experiencia municipal</span> ↓</a></div>
-      </div>
-    </header>
-    <main>
-
-    <!-- 01. JarBees — Core Project -->
-    <div
-      class="w3-row w3-padding-64 w3-card-2"
-      id="jarbees"
-      data-project="jarbees"
-      style="
-        background: linear-gradient(
-          135deg,
-          #060913 0%,
-          #0b1220 50%,
-          #080c16 100%
-        );
-        border-top: 2px solid #1c334b;
-        color: #fff;
-      "
-    >
-      <div class="jarbees-container">
-        <div class="jarbees-row">
-          <div class="jarbees-col-text">
-            <span
-              class="w3-tag tag-text jarbees-badge"
-              style="
-                background: rgba(126, 184, 212, 0.1);
-                color: #7eb8d4;
-                border: 1px solid rgba(126, 184, 212, 0.25);
-                border-radius: 20px;
-                letter-spacing: 2px;
-                padding: 5px 16px;
-                margin-bottom: 14px;
-                display: inline-block;
-                width: fit-content;
-              "
-            >
-              <span data-lang="en">01 · Local AI</span>
-          <span data-lang="es">01 · IA local</span>
-            </span>
-
-            <h2
-              class="w3-text-white"
-              style="
-                font-family: 'Inter', sans-serif;
-                font-weight: 700;
-                letter-spacing: 2px;
-                font-size: 2.2rem;
-                margin-top: 0;
-                margin-bottom: 6px;
-              "
-            >
-              JarBees
-            </h2>
-
-            <p class="stack">TypeScript · NestJS · PostgreSQL / pgvector · Next.js</p>
-        <p class="project-copy">
-          <span data-lang="en">JarBees began as a product catalog. With AI assistance, I turned it into a personal assistant that runs language models locally, searches documents and keeps context between conversations.</span>
-          <span data-lang="es">JarBees empezó como un catálogo de productos. Con ayuda de IA, lo convertí en un asistente personal que ejecuta modelos de lenguaje en mi equipo, consulta documentos y conserva el contexto entre conversaciones.</span>
-        </p>
-        <p class="project-copy">
-          <span data-lang="en">In 2026 I focused on how the assistant chooses its sources. I tested cases where it retrieved irrelevant documents or reused references from a previous question.</span>
-          <span data-lang="es">En 2026 me concentré en cómo el asistente elige sus fuentes. Probé casos en los que recuperaba documentos irrelevantes o reutilizaba referencias de una pregunta anterior.</span>
-        </p>
-      <details class="tech-accordion">
-        <summary><span data-lang="en">Testing and human review</span>
-          <span data-lang="es">Pruebas y revisión humana</span></summary>
-        <div class="tech-accordion-body">
-        <p class="project-copy">
-          <span data-lang="en">For coding tasks, a prototype prepares changes in a separate Git working tree. The interface shows the diff, an HTML preview and Playwright checks so I can accept or discard the proposal.</span>
-          <span data-lang="es">Para tareas de programación, un prototipo prepara cambios en una copia de trabajo aislada con Git. La interfaz muestra las diferencias, una vista previa del HTML y las pruebas de Playwright para que pueda aceptar o descartar la propuesta.</span>
-        </p>
-        <p class="project-copy">
-          <span data-lang="en">The public interface requires a local backend to run the assistant.</span>
-          <span data-lang="es">La interfaz pública requiere un servidor local para ejecutar el asistente.</span>
-        </p>
-        </div>
-      </details>
-            <!-- Action Links -->
-            <div style="display: flex; gap: 10px; align-items: center; flex-wrap: wrap;">
-              <a
-                href="https://github.com/ifernandez89/productos_crud_bkd"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="btn-interact btn-interact-dark"
-                style="margin-top: 0; text-decoration: none;"
-              >
-                <i class="fa fa-github" aria-hidden="true"></i>
-                <span data-lang="en">Backend ↗</span>
-                <span data-lang="es">Backend ↗</span>
-              </a>
-              <a
-                href="https://github.com/ifernandez89/productos_crud_frd"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="btn-interact btn-interact-dark"
-                style="margin-top: 0; text-decoration: none;"
-              >
-                <i class="fa fa-github" aria-hidden="true"></i>
-                <span data-lang="en">Frontend ↗</span>
-                <span data-lang="es">Frontend ↗</span>
-              </a>
-              <a
-                href="https://ifernandez89.github.io/productos_crud_frd/"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="btn-interact"
-                style="margin-top: 0; text-decoration: none;"
-              >
-                <span data-lang="en">Web interface ↗</span>
-                <span data-lang="es">Interfaz web ↗</span>
-              </a>
-            </div>
-          </div>
-
-          <div class="jarbees-col-media">
-            <div class="jarbees-gallery">
-              <div class="gallery-main-img item">
-                <img
-                  src="fotos/jarbees_1.jpg"
-                  id="jarbeesMainImage"
-                  alt="JarBees Web Interface"
-                  style="
-                    width: 100%;
-                    border-radius: 16px;
-                    border: 1px solid #1c334b;
-                    box-shadow: 0 12px 36px rgba(0, 80, 160, 0.25);
-                  "
-                />
-              </div>
-              <div class="gallery-thumbs">
-                <button type="button" class="thumb-img active" aria-pressed="true" onclick="setProjectImage('jarbees', 'fotos/jarbees_1.jpg', this)" ><img src="fotos/jarbees_1.jpg" alt="JarBees Interface View 1" /></button>
-                <button type="button" class="thumb-img" aria-pressed="false" onclick="setProjectImage('jarbees', 'fotos/jarbees_2.jpg', this)" ><img src="fotos/jarbees_2.jpg" alt="JarBees Interface View 2" /></button>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-    <!-- 02. ArcheoScope — Core Project -->
-    <div
-      class="w3-row w3-padding-64 w3-card-2"
-      id="archeoscope"
-      data-project="archeoscope"
-      style="
-        background: linear-gradient(
-          135deg,
-          #0a0a1a 0%,
-          #0d1b2a 50%,
-          #0a192f 100%
-        );
-        border-top: 2px solid #1a3a5c;
-      "
-    >
-      <div class="jarbees-container feature-grid">
-      <div class="w3-center" style="padding: 20px 16px">
-        <div class="archeoscope-gallery" style="max-width: 340px; width: 100%; margin: 0 auto;">
-          <div class="gallery-main-img item" style="border-radius: 24px; overflow: hidden; box-shadow: 0 12px 48px rgba(0, 100, 180, 0.35), 0 0 80px rgba(0, 60, 120, 0.2);">
-            <img
-              src="fotos/archeoscope_app_mobile.png"
-              id="archeoscopeMainImage"
-              alt="ArcheoScope Interface"
-              style="width: 100%; display: block;"
-            />
-          </div>
-          <div class="gallery-thumbs" style="justify-content: center; margin-top: 12px;">
-            <button type="button" class="thumb-img active" aria-pressed="true" onclick="setProjectImage('archeoscope', 'fotos/archeoscope_app_mobile.png', this)" style="width: 60px; height: 45px;"><img src="fotos/archeoscope_app_mobile.png" alt="ArcheoScope Mobile Observatory" /></button>
-            <button type="button" class="thumb-img" aria-pressed="false" onclick="setProjectImage('archeoscope', 'fotos/archeoscope_1.jpg', this)" style="width: 60px; height: 45px;"><img src="fotos/archeoscope_1.jpg" alt="ArcheoScope Sky View" /></button>
-            <button type="button" class="thumb-img" aria-pressed="false" onclick="setProjectImage('archeoscope', 'fotos/archeoscope_2.jpg', this)" style="width: 60px; height: 45px;"><img src="fotos/archeoscope_2.jpg" alt="ArcheoScope Solar System Simulation" /></button>
-          </div>
-        </div>
-      </div>
-      <div class="feature-text">
-        <span
-          class="w3-tag tag-text"
-          style="
-            background: #1a3a5c;
-            color: #7eb8d4;
-            border-radius: 20px;
-            letter-spacing: 2px;
-            padding: 5px 16px;
-            margin-bottom: 14px;
-            display: inline-block;
-          "
-        >
-          <span data-lang="en">02 · Interactive astronomy</span>
-          <span data-lang="es">02 · Astronomía interactiva</span>
-        </span>
-
-        <div style="display: flex; align-items: center; gap: 14px; margin-bottom: 8px; flex-wrap: wrap;">
-          <img
-            src="fotos/logo-archeoscope-main.png"
-            alt="ArcheoScope Logo"
-            style="max-height: 46px; width: auto; max-width: 100%; object-fit: contain;"
-          />
-          <h2
-            class="w3-text-white"
-            style="
-              font-family: 'Inter', sans-serif;
-              font-weight: 700;
-              letter-spacing: 2px;
-              font-size: 2rem;
-              margin: 0;
-            "
-          >
-            ArcheoScope
-          </h2>
-        </div>
-
-        <p class="stack">Three.js · React Three Fiber · WebGL · Web Audio</p>
-        <p class="project-copy">
-          <span data-lang="en">ArcheoScope brings together two ways to explore the sky. On desktop, you can visit 3D recreations of archaeological sites. On mobile, you can use the sky viewer to identify stars and planets.</span>
-          <span data-lang="es">ArcheoScope reúne dos formas de explorar el cielo. En computadora se pueden recorrer recreaciones 3D de sitios arqueológicos. En el celular, el observatorio permite identificar estrellas y planetas.</span>
-        </p>
-        <p class="project-copy">
-          <span data-lang="en">I worked on scene navigation, integrating astronomical calculations and procedural sound. In 2026 I also prepared a browser build for itch.io.</span>
-          <span data-lang="es">Trabajé en la navegación de las escenas, la integración de cálculos astronómicos y la generación de sonido. En 2026 preparé una versión web para itch.io.</span>
-        </p>
-      <details class="tech-accordion">
-        <summary><span data-lang="en">Trailer and visual credits</span>
-          <span data-lang="es">Tráiler y créditos visuales</span></summary>
-        <div class="tech-accordion-body">
-          <p id="archeoscope-pc"><a href="https://www.youtube.com/watch?v=t3qUjLpuhYc"><span data-lang="en">Watch trailer</span>
-          <span data-lang="es">Ver tráiler</span> ↗</a></p>
-          <p><span data-lang="en">Video and game art by</span>
-          <span data-lang="es">Arte del video y del juego de</span> <a href="https://www.behance.net/gallery/191229561/Portfolio-artistico">Paola Quagliano ↗</a></p>
-        </div>
-      </details>
-        <div style="display: flex; gap: 12px; flex-wrap: wrap; align-items: center;">
-          <a
-            href="https://ifernandez89.github.io/ArcheoScope/"
-            target="_blank"
-            rel="noopener noreferrer"
-            class="w3-button tag-text"
-            style="
-              background: #1a3a5c;
-              color: #7eb8d4;
-              border-radius: 6px;
-              padding: 10px 20px;
-              letter-spacing: 1px;
-              border: 1px solid #2a5a8c;
-            "
-          >
-            <span data-lang="en">Launch Application ↗</span>
-            <span data-lang="es">Abrir aplicación ↗</span>
-          </a>
-          <a
-            href="https://github.com/ifernandez89/ArcheoScope"
-            target="_blank"
-            rel="noopener noreferrer"
-            class="w3-button tag-text"
-            style="
-              background: transparent;
-              color: #7eb8d4;
-              border-radius: 6px;
-              padding: 10px 20px;
-              letter-spacing: 1px;
-              border: 1px solid #2a5a8c;
-            "
-          >
-            <i class="fa fa-github"></i>
-            <span data-lang="en">Repository ↗</span>
-            <span data-lang="es">Repositorio ↗</span>
-          </a>
-          <button
-            type="button"
-            data-interact
-            class="btn-interact btn-interact-dark"
-            style="margin-top: 0;"
-            aria-label="Open interactive preview of ArcheoScope"
-          >
-            <span data-lang="en">Live preview</span>
-            <span data-lang="es">Vista interactiva</span>
-          </button>
-        </div>
-      </div>
-    </div>
-    </div>
-    <div class="folio-band" id="experience">
-      <div class="folio-inner">
-        <p class="eyebrow"><span data-lang="en">Public sector experience</span>
-          <span data-lang="es">Experiencia en el sector público</span></p>
-        <h2>Municipalidad de Paraná</h2>
-        <div class="municipal">
-          <article>
-            <h3>SIGAP · <span data-lang="en">Public lighting</span>
-          <span data-lang="es">Alumbrado público</span></h3>
-                    <p class="project-copy">
-          <span data-lang="en">I developed a system to manage technical records for public lighting. I used Java, PostgreSQL with PostGIS and QGIS to connect each record to its location on a map.</span>
-          <span data-lang="es">Desarrollé un sistema para gestionar los registros técnicos del alumbrado público. Usé Java, PostgreSQL con PostGIS y QGIS para vincular cada registro con su ubicación en el mapa.</span>
-        </p>
-          </article>
-          <article>
-            <h3>TDI · GEDO</h3>
-                    <p class="project-copy">
-          <span data-lang="en">I contributed to municipal digital transformation initiatives, supporting administrative workflows and the use of electronic official documents.</span>
-          <span data-lang="es">Colaboré con el área de Innovación Pública y Transformación Digital en la digitalización de trámites y el uso de herramientas de generación de documentos electrónicos oficiales.</span>
-        </p>
-          </article>
-        </div>
-      </div>
-    </div>
-    <div class="folio-band secondary" id="explorations">
-      <div class="folio-inner">
-        <p class="eyebrow">2026</p>
-        <h2><span data-lang="en">Other projects</span>
-          <span data-lang="es">Otros proyectos</span></h2>
-        <article id="research-lab">
-          <h3><a href="https://github.com/ifernandez89/archeoscopeOrigins/tree/main/benchmarks/tf-002">ArcheoScope Origins ↗</a></h3>
-                  <p class="project-copy">
-          <span data-lang="en">I separated the original Python backend from the 3D project to compare satellite observations. In Tenerife, none of the 61 areas flagged by the initial survey met the criteria for collecting more data.</span>
-          <span data-lang="es">Separé el backend original en Python del proyecto 3D para comparar imágenes satelitales. En Tenerife, ninguna de las 61 áreas que señaló el primer filtro cumplió los criterios para seguir reuniendo datos.</span>
-        </p>
-        </article>
-        <article>
-          <h3><a href="https://github.com/ifernandez89/WorldRadio">WorldRadio ↗</a> · <a href="https://github.com/ifernandez89/AetherWalls">AetherWalls ↗</a></h3>
-                  <p class="project-copy">
-          <span data-lang="en">I used Web Audio to make WebGL scenes respond to local music and compatible radio streams. I then adapted those scenes for Android live wallpapers using Kotlin and OpenGL ES.</span>
-          <span data-lang="es">Usé Web Audio para que las escenas WebGL respondan a la música local y a las emisoras compatibles. Después adapté esas escenas como fondos animados de Android con Kotlin y OpenGL ES.</span>
-        </p>
-        </article>
-        <article id="wasm-runtime">
-          <h3><a href="https://ifernandez89.github.io/DevilutionX/?force_desktop=1">NIGHTMARE ↗</a> · <a href="https://ifernandez89.github.io/DevilutionX/gens/index.html">Retro Hub ↗</a></h3>
-                  <p class="project-copy">
-          <span data-lang="en">I adapted the open-source DevilutionX engine for the browser with WebAssembly. In Retro Hub I worked on keyboard input and keeping saved games in IndexedDB.</span>
-          <span data-lang="es">Adapté el motor de código abierto DevilutionX al navegador con WebAssembly. En Retro Hub trabajé en los controles de teclado y el guardado de partidas en IndexedDB.</span>
-        </p>
-          <a href="https://github.com/ifernandez89/DevilutionX"><span data-lang="en">Source and upstream credits</span>
-          <span data-lang="es">Código y créditos del proyecto original</span> ↗</a>
-        </article>
-        <div id="ecosystem">
-              <details class="tech-accordion">
-        <summary><span data-lang="en">More prototypes and tools</span>
-          <span data-lang="es">Más prototipos y herramientas</span></summary>
-        <div class="tech-accordion-body">
-          <p><a href="https://github.com/ifernandez89/productos_crud_bkd/tree/main/scientific-lab">Scientific Lab</a> · <a href="https://github.com/ifernandez89/JarbeesMotion">Motion</a><br><span data-lang="en">Android sensor readings and a phone that doubles as a Windows trackpad.</span>
-          <span data-lang="es">Lectura de sensores de Android y uso del celular como panel táctil para Windows.</span></p>
-          <p><a href="https://ifernandez89.github.io/Jarbees_the_game/">JarBees: The Game</a> · <a href="https://github.com/ifernandez89/Jarbees_the_game">Object Lab</a><br><span data-lang="en">A lighter mobile flight scene and experiments with parametric 3D objects.</span>
-          <span data-lang="es">Una escena de vuelo más liviana para celulares y pruebas con objetos 3D paramétricos.</span></p>
-          <p><a href="https://ifernandez89.github.io/PlantasMedicinales/">Plantas Medicinales</a><br><span data-lang="en">A searchable herbarium with offline access and exportable tables.</span>
-          <span data-lang="es">Herbario con búsqueda, consulta sin conexión y tablas para exportar.</span></p>
-          <p><a href="https://github.com/ifernandez89/Radar-Dev">Radar-Dev</a> · <a href="https://github.com/ifernandez89/Contactos-Eventos">Contactos-Eventos</a><br><span data-lang="en">Regional directories organized by location and activity.</span>
-          <span data-lang="es">Directorios regionales organizados por localidad y actividad.</span></p>
-          <p><a href="https://ifernandez89.github.io/pillow/">Pillow</a> · <a href="https://ifernandez89.github.io/BlueCosmicStorm/">Oxlahun Cauac</a> · <a href="https://github.com/ifernandez89/mate">Mate</a><br><span data-lang="en">Web interfaces for a store, a calendar and a guide to mate.</span>
-          <span data-lang="es">Interfaces web para una tienda, un calendario y una guía sobre el mate.</span></p>
-          <p><a href="https://github.com/ifernandez89/cs16-config">Counter-Strike 1.6</a><br><span data-lang="en">Personal scripts and configuration for AMX Mod X.</span>
-          <span data-lang="es">Scripts y configuración personal para AMX Mod X.</span></p>
-        </div>
-      </details>
-        </div>
-        <details class="tech-accordion" id="about">
-          <summary><span data-lang="en">Interface sketches and 3D viewer</span>
-          <span data-lang="es">Diseños de interfaz y visor 3D</span></summary>
+<html lang="es" data-lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ignacio Gabriel Fernández · Digital Playground</title>
+<meta name="theme-color" content="#0b1017">
+<meta name="description" content="Portfolio de Ignacio Gabriel Fernández. IA local, mapas, experiencias interactivas y videojuegos desde Paraná, Argentina.">
+<meta property="og:title" content="Ignacio Gabriel Fernández · Digital Playground">
+<meta property="og:image" content="https://ifernandez89.github.io/fotos/archeoscope_1.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://ifernandez89.github.io/fotos/archeoscope_1.jpg">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="favicon-32.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="stylesheet" href="style.css">
+<script defer src="catalog.js"></script>
+<script defer src="script.js"></script>
+</head>
+<body id="home">
+<header>
+<a class="brand" href="#home">if<span>.</span></a>
+<nav><a href="#explorations"><span data-lang="es">Proyectos</span><span data-lang="en">Projects</span></a><a href="#experience"><span data-lang="es">Experiencia</span><span data-lang="en">Experience</span></a><a href="#contact"><span data-lang="es">Contacto</span><span data-lang="en">Contact</span></a></nav>
+<div class="actions">
+<button id="lang" lang="en">EN</button>
+<button id="pdf"><span><span data-lang="es">Exportar</span><span data-lang="en">Export</span></span> PDF ↓</button>
+</div>
+</header>
+<main>
+<section class="hero">
+<div>
+<small>Digital Playground &nbsp; / &nbsp; Paraná, AR</small>
+<h1>Ignacio Gabriel <br>Fernández<span>.</span></h1>
+<p><span data-lang="es">Desarrollador full stack. Exploro la IA local, los mapas y los mundos interactivos.</span><span data-lang="en">Full-stack developer exploring local AI, maps and interactive worlds.</span></p>
+<a class="primary" href="#explorations"><span data-lang="es">Explorar proyectos ↓</span><span data-lang="en">Explore projects ↓</span></a>
+<a href="https://github.com/ifernandez89">GitHub ↗</a>
+</div>
+<aside>
+<canvas width="560" height="280" aria-hidden="true"></canvas>
+<div class="controls"><small id="position"></small><button id="prev" aria-label="Anterior / Previous">←</button><button id="next" aria-label="Siguiente / Next">→</button></div>
+<a id="question" aria-live="polite"></a>
+</aside>
+</section>
+<section id="explorations">
+<small><span data-lang="es">01 / Laboratorio</span><span data-lang="en">01 / Lab</span></small>
+<h2><span data-lang="es">Proyectos</span><span data-lang="en">Projects</span></h2>
+<div id="filters"></div>
+<div id="grid"></div>
+<noscript><a href="https://github.com/ifernandez89">GitHub ↗</a></noscript>
+<details id="ecosystem"><summary><span data-lang="es">Más prototipos y herramientas</span><span data-lang="en">More prototypes and tools</span></summary>
+<p><a href="https://github.com/ifernandez89/productos_crud_bkd/tree/main/scientific-lab">Scientific Lab</a> · <a href="https://github.com/ifernandez89/JarbeesMotion">JarBees Motion</a> · <a href="https://github.com/ifernandez89/Radar-Dev">Radar Dev</a> · <a href="https://github.com/ifernandez89/Contactos-Eventos">Contactos & Eventos</a> · <a href="https://ifernandez89.github.io/pillow/">Pillow</a> · <a href="https://ifernandez89.github.io/BlueCosmicStorm/">BlueCosmicStorm</a> · <a href="https://github.com/ifernandez89/cs16-config">CS 1.6</a></p></details>
+<details id="about"><summary><span data-lang="es">Diseños de interfaz y visor 3D</span><span data-lang="en">Interface design and 3D viewer</span></summary>
           <div id="figma">
       <div class="figma-grid">
         <div class="figma-card" id="ifernandez">
@@ -646,78 +114,26 @@
         </model-viewer>
         <p
           class="body-text"
-          style="color: #4a7a9b; font-size: 78%; margin-top: 10px"
+          style="color: #abbed1; font-size: 78%; margin-top: 10px"
         >
           <span data-lang="en">drag to orbit · scroll to zoom · pinch on mobile</span>
           <span data-lang="es">arrastrar para rotar · scroll para zoom · pellizcar en móvil</span>
         </p>
-        </details>
-      </div>
-    </div>
-    <div
-      class="w3-row w3-padding-64 position w3-card-2"
-      id="designer"
-      style="
-        background-size: cover;
-        background-image: url(fotos/mmirrored2.png);
-        opacity: 1;
-      "
-    >
-      <div class="w3-col m5">
-        <section>
-          <div>
-            <img
-              src="fotos/ig.jpg"
-              class="w3-white center w3-image"
-              alt="Ignacio Gabriel Fernández"
-            />
-          </div>
-        </section>
-      </div>
-      <div class="w3-col m7" style="padding: 0 24px;">
-        <h2
-          class="w3-text-white"
-          style="font-family: 'Inter', sans-serif; font-weight: 600"
-        >
-          Ignacio Gabriel Fernández
-        </h2>
-        <div id="ai-workflow">
-        <p class="project-copy">
-          <span data-lang="en">I use AI assistants extensively to explore solutions, write code and prepare tests. I define the scope, review proposed changes and check the results before deciding what to keep.</span>
-          <span data-lang="es">Uso asistentes de IA en buena parte del desarrollo, desde la exploración de soluciones hasta la escritura de código y pruebas. Defino el alcance, reviso los cambios propuestos y compruebo los resultados antes de decidir qué incorporar.</span>
-        </p>
-        </div>
-        <p class="body-text" style="margin-bottom: 10px;">
-          <span
-            class="w3-padding w3-black w3-opacity-min"
-            style="font-size: 95%; font-family: 'Inter', sans-serif; font-weight: 500; display: inline-block; border-radius: 6px;"
-          >
-            <span data-lang="en">University Technician in Programming (UTN Paraná — Entre Ríos)</span>
-            <span data-lang="es">Técnico Universitario en Programación (UTN Paraná — Entre Ríos)</span>
-          </span>
-        </p>
-        <p class="body-text" style="margin-bottom: 10px;">
-          <span
-            class="w3-padding w3-black w3-opacity-min"
-            style="font-size: 95%; font-family: 'Inter', sans-serif; font-weight: 500; display: inline-block; border-radius: 6px;"
-          >
-            <span data-lang="en">Web Developer (Argentina Programa 4.0) · UX/UI Design (UADER)</span>
-            <span data-lang="es">Desarrollador Web (Argentina Programa 4.0) · Diseño UX/UI (UADER)</span>
-          </span>
-        </p>
-      </div>
-    </div>
-    <!-- Contact Section -->
-    <section class="contact-section" id="contact">
-      <div class="contact-inner">
-        <h2 class="contact-title">
-          <span data-lang="en">Contact</span>
-          <span data-lang="es">Contacto</span>
-        </h2>
-        <p class="contact-subtitle">
-          <span data-lang="en">Interested in collaborating, discussing a technical project, or getting in touch? Send me a message.</span>
-          <span data-lang="es">¿Te interesa colaborar, conversar sobre un proyecto técnico o ponerte en contacto? Enviame un mensaje.</span>
-        </p>
+</details></section>
+<section id="experience">
+<small><span data-lang="es">02 / Experiencia</span><span data-lang="en">02 / Experience</span></small>
+<h2>Municipalidad de Paraná</h2>
+<div class="split">
+<article><h3>SIGAP</h3><p><span data-lang="es">Gestión de alumbrado público con registros técnicos vinculados a su ubicación en el mapa.</span><span data-lang="en">Public lighting management with technical records linked to locations on a map.</span></p><small>Java · PostgreSQL · PostGIS · QGIS</small></article>
+<article><h3>TDI · GEDO</h3><p><span data-lang="es">Colaboración con Innovación Pública en la digitalización de trámites y la generación de documentos electrónicos oficiales.</span><span data-lang="en">Working with the public innovation team to digitize procedures and generate official electronic documents.</span></p></article>
+</div></section>
+<section id="designer"><small><span data-lang="es">03 / Perfil</span><span data-lang="en">03 / Profile</span></small>
+<h2><span data-lang="es">Formación y práctica</span><span data-lang="en">Education and practice</span></h2>
+<p><span data-lang="es">Técnico Universitario en Programación · UTN Paraná<br>Desarrollo web · Argentina Programa 4.0 / Diseño UX/UI · UADER</span><span data-lang="en">University Technician in Programming · UTN Paraná<br>Web development · Argentina Programa 4.0 / UX/UI design · UADER</span></p>
+<p><span data-lang="es">En proyectos personales uso asistentes de IA para explorar soluciones, escribir código y preparar pruebas. Defino el alcance, reviso los cambios y verifico los resultados.</span><span data-lang="en">In personal projects I use AI assistants to explore solutions, write code and prepare tests. I define scope, review changes and verify results.</span></p></section>
+<section id="contact"><small><span data-lang="es">04 / Contacto</span><span data-lang="en">04 / Contact</span></small><h2><span data-lang="es">¿Hablamos?</span><span data-lang="en">Get in touch</span></h2>
+<p><a href="mailto:nacho.xiphos@gmail.com">nacho.xiphos@gmail.com</a> · <a href="https://wa.me/543434704479">WhatsApp ↗</a> · <a href="https://cafecito.app/ifernandez89">Cafecito ↗</a></p>
+<details><summary><span data-lang="es">Enviar un mensaje</span><span data-lang="en">Send a message</span></summary>
         <form
           class="contact-form"
           action="https://formsubmit.co/nacho.xiphos@gmail.com"
@@ -783,80 +199,6 @@
             <span data-lang="es">Enviar mensaje</span>
           </button>
         </form>
-        <div class="contact-alt">
-          <p>
-            <span data-lang="en">Or reach me directly:</span>
-            <span data-lang="es">O contactame directamente:</span>
-          </p>
-          <div class="contact-links">
-            <a href="mailto:nacho.xiphos@gmail.com" aria-label="Email"
-              ><i class="fa fa-envelope-o"></i> nacho.xiphos@gmail.com</a
-            >
-            <a
-              href="https://www.linkedin.com/in/ignacio-fernández-b88631184"
-              target="_blank"
-              rel="noopener noreferrer"
-              aria-label="LinkedIn"
-              ><i class="fa fa-linkedin"></i> LinkedIn</a
-            >
-            <a
-              href="https://github.com/ifernandez89"
-              target="_blank"
-              rel="noopener noreferrer"
-              aria-label="GitHub"
-              ><i class="fa fa-github"></i> GitHub</a
-            >
-            <a
-              href="https://wa.me/543434704479"
-              target="_blank"
-              rel="noopener noreferrer"
-              aria-label="WhatsApp"
-              ><i class="fa fa-whatsapp"></i> WhatsApp</a
-            >
-            <a href="https://cafecito.app/ifernandez89" target="_blank" rel="noopener noreferrer">Cafecito ↗</a>
-          </div>
-          <button
-            id="pwa-install-btn"
-            style="display: none; margin-top: 28px"
-            aria-label="Install app"
-          >
-            <i class="fa fa-download" style="margin-right: 8px"></i>
-            <span data-lang="en">Add to Home Screen</span>
-            <span data-lang="es">Agregar a pantalla de inicio</span>
-          </button>
-        </div>
-      </div>
-    </section>
-
-    <!-- Footer -->
-    </main>
-    <footer class="site-footer-new">
-      <div class="footer-inner">
-        <p class="footer-copy">
-          © <span id="footer-year"></span> Ignacio Gabriel Fernández · Paraná, Entre Ríos, Argentina
-        </p>
-        <a href="#home" class="footer-top" aria-label="Back to top"
-          ><i class="fa fa-chevron-up"></i
-        ></a>
-      </div>
-    </footer>
-
-    <script src="script.js"></script>
-    <script>
-      document.querySelectorAll(".item").forEach(function (item) {
-        item.addEventListener("mousemove", function (e) {
-          const img = this.querySelector("img");
-          if (!img) return;
-          const rect = this.getBoundingClientRect();
-          const x = e.clientX - rect.left;
-          const y = e.clientY - rect.top;
-          const xPercent = (x / rect.width) * 100;
-          const yPercent = (y / rect.height) * 100;
-          img.style.transformOrigin = `${xPercent}% ${yPercent}%`;
-        });
-      });
-      document.getElementById("footer-year").textContent =
-        new Date().getFullYear();
-    </script>
-  </body>
-</html>
+</details></section></main>
+<footer>© Ignacio Gabriel Fernández &nbsp; · &nbsp; <a href="#home"><span data-lang="es">↑ Inicio</span><span data-lang="en">Back to top ↑</span></a> <button hidden id="install"><span data-lang="es">Instalar</span><span data-lang="en">Install</span></button></footer>
+</body></html>

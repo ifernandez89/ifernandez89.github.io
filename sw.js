@@ -1,5 +1,5 @@
-const CACHE_NAME = 'ifernandez-portfolio-v6';
-const CACHE_STATIC = 'ifernandez-static-v6';
+const CACHE_NAME = 'ifernandez-portfolio-v7';
+const CACHE_STATIC = 'ifernandez-static-v7';
 
 // Assets to pre-cache on install
 const PRECACHE_ASSETS = [
@@ -17,9 +17,9 @@ const PRECACHE_ASSETS = [
   '/fotos/mmirrored1.png',
   '/fotos/mmirrored2.png',
   '/fotos/ig.jpg',
-  '/fotos/jarbees_1.jpg',
+  '/fotos/archeoscope_1.jpg',
   '/fotos/archeoscope_app_mobile.png',
-  '/projects.json',
+  '/catalog.js',
   '/fotos/figma1.png',
   '/fotos/figma2.png',
   '/fotos/figma3.png',

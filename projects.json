@@ -3,7 +3,7 @@
     "jarbees": {
       "name": "JarBees — Web Interface",
       "liveUrl": "https://ifernandez89.github.io/productos_crud_frd/",
-      "fallbackImage": "fotos/jarbees_1.jpg",
+      "fallbackImage": "icons/icon-512x512.png",
       "embeddable": true
     },
     "archeoscope": {

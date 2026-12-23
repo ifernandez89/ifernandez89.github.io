@@ -1,5 +1,11 @@
 # Changelog
 
+## [2026-12-23] — Digital Playground
+
+- Galería bilingüe con 12 proyectos, filtros, portadas procedurales y seis preguntas navegables por gesto o botones. Herbarium y JarBees The Game tienen ficha propia.
+- Vista de impresión completa para guardar en PDF, incluso con filtros activos. Se conservan contacto, instalación, visor 3D y diseños.
+- Se quitaron LinkedIn y las capturas antiguas de JarBees de la página, metadatos y precaché. Caché v7.
+
 ## [2026-12-16] — Portfolio 2026
 
 - Simplifiqué la portada y el menú en español e inglés. JarBees y ArcheoScope conservan sus galerías y la experiencia en la Municipalidad de Paraná aparece a continuación.
